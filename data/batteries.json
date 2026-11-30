@@ -3,63 +3,20 @@
     "brand": "Samsung",
     "category": "cat_batteries",
     "subCategory": "",
-    "partName": "EB-BT710ABE",
+    "partName": "BA566ASE",
     "compatibleDevices": [
-      "A10s",
-      "A11",
-      "A20s",
-      "A21"
+      "A36 5G",
+      "A56 5G"
     ]
   },
   {
     "brand": "Samsung",
     "category": "cat_batteries",
     "subCategory": "",
-    "partName": "EB-BA315ABY",
+    "partName": "BE-BA520ABE | BE-BJ530ABE",
     "compatibleDevices": [
-      "A31",
-      "A32 4G",
-      "A22 4G"
-    ]
-  },
-  {
-    "brand": "Samsung",
-    "category": "cat_batteries",
-    "subCategory": "",
-    "partName": "EB-BA505ABNU",
-    "compatibleDevices": [
-      "A20",
-      "A30",
-      "A30s",
-      "A50",
-      "A50s",
-      "A5 2015"
-    ]
-  },
-  {
-    "brand": "Samsung",
-    "category": "cat_batteries",
-    "subCategory": "",
-    "partName": "EB-BA217ABY",
-    "compatibleDevices": [
-      "A21s",
-      "A12",
-      "A04s",
-      "A13 4G",
-      "A13 5G",
-      "A02",
-      "M13"
-    ]
-  },
-  {
-    "brand": "Samsung",
-    "category": "cat_batteries",
-    "subCategory": "",
-    "partName": "EB-BM146ABY",
-    "compatibleDevices": [
-      "M14",
-      "M34",
-      "M54"
+      "A5 2017 ( A520 )",
+      "j5 2017 ( j530 )"
     ]
   },
   {
@@ -86,6 +43,153 @@
     "brand": "Samsung",
     "category": "cat_batteries",
     "subCategory": "",
+    "partName": "EB-BA166ABY",
+    "compatibleDevices": [
+      "A16",
+      "A16 5G",
+      "A17 4G",
+      "A17 5G",
+      "A26"
+    ]
+  },
+  {
+    "brand": "Samsung",
+    "category": "cat_batteries",
+    "subCategory": "",
+    "partName": "EB-BA217ABY",
+    "compatibleDevices": [
+      "A21s",
+      "A12",
+      "A04s",
+      "A13 4G",
+      "A13 5G",
+      "A02",
+      "M13",
+      "Samsung Galaxy A02",
+      "Samsung Galaxy A04s",
+      "Samsung Galaxy A12 (India)",
+      "Samsung Galaxy A12 Nacho",
+      "Samsung Galaxy A13 (SM-A137)",
+      "Samsung Galaxy A21s",
+      "Samsung Galaxy M02",
+      "Oppo A12",
+      "Samsung Galaxy M12 (India)"
+    ]
+  },
+  {
+    "brand": "Samsung",
+    "category": "cat_batteries",
+    "subCategory": "",
+    "partName": "EB-BA315ABY",
+    "compatibleDevices": [
+      "A31",
+      "A32 4G",
+      "A22 4G"
+    ]
+  },
+  {
+    "brand": "Samsung",
+    "category": "cat_batteries",
+    "subCategory": "",
+    "partName": "EB-BA336ABY",
+    "compatibleDevices": [
+      "A33 5G",
+      "A53 5G"
+    ]
+  },
+  {
+    "brand": "Samsung",
+    "category": "cat_batteries",
+    "subCategory": "",
+    "partName": "EB-BA426ABY",
+    "compatibleDevices": [
+      "EB-BM325ABN",
+      "M22",
+      "M32 4G",
+      "A42 5G",
+      "A32 5G",
+      "A72"
+    ]
+  },
+  {
+    "brand": "Samsung",
+    "category": "cat_batteries",
+    "subCategory": "",
+    "partName": "EB-BA505ABNU",
+    "compatibleDevices": [
+      "A20",
+      "A30",
+      "A30s",
+      "A50",
+      "A50s",
+      "A5 2015"
+    ]
+  },
+  {
+    "brand": "Samsung",
+    "category": "cat_batteries",
+    "subCategory": "",
+    "partName": "EB-BA546ABY",
+    "compatibleDevices": [
+      "A25 5G",
+      "A34 5G",
+      "A35 5G",
+      "A54 5G",
+      "A55 5G"
+    ]
+  },
+  {
+    "brand": "Samsung",
+    "category": "cat_batteries",
+    "subCategory": "",
+    "partName": "EB-BA750ABU",
+    "compatibleDevices": [
+      "A10",
+      "M10",
+      "A7 ( 2018 )",
+      "A6s",
+      "A8s",
+      "A9 PRO",
+      "A60s"
+    ]
+  },
+  {
+    "brand": "Samsung",
+    "category": "cat_batteries",
+    "subCategory": "",
+    "partName": "EB-BG781ABY",
+    "compatibleDevices": [
+      "A52 4G",
+      "A52 5G",
+      "A52s 5G",
+      "S20 FE"
+    ]
+  },
+  {
+    "brand": "Samsung",
+    "category": "cat_batteries",
+    "subCategory": "",
+    "partName": "EB-BJ805ABE",
+    "compatibleDevices": [
+      "Samsung Galaxy A6+",
+      "Samsung Galaxy J8 (2018)"
+    ]
+  },
+  {
+    "brand": "Samsung",
+    "category": "cat_batteries",
+    "subCategory": "",
+    "partName": "EB-BM146ABY",
+    "compatibleDevices": [
+      "M14",
+      "M34",
+      "M54"
+    ]
+  },
+  {
+    "brand": "Samsung",
+    "category": "cat_batteries",
+    "subCategory": "",
     "partName": "EB-BM156ABY",
     "compatibleDevices": [
       "M15",
@@ -96,10 +200,73 @@
     "brand": "Samsung",
     "category": "cat_batteries",
     "subCategory": "",
+    "partName": "EB-BM207ABY",
+    "compatibleDevices": [
+      "M20",
+      "M20s",
+      "M21",
+      "M21s",
+      "M30",
+      "M30s",
+      "M31",
+      "F41"
+    ]
+  },
+  {
+    "brand": "Samsung",
+    "category": "cat_batteries",
+    "subCategory": "",
+    "partName": "EB-BM526ABS",
+    "compatibleDevices": [
+      "A23",
+      "A23 5G",
+      "A73 5G",
+      "M23",
+      "M33",
+      "M52",
+      "M53 5G"
+    ]
+  },
+  {
+    "brand": "Samsung",
+    "category": "cat_batteries",
+    "subCategory": "",
     "partName": "EB-BS936ABY",
     "compatibleDevices": [
       "S25 PLUS",
       "S25 FE"
+    ]
+  },
+  {
+    "brand": "Samsung",
+    "category": "cat_batteries",
+    "subCategory": "",
+    "partName": "EB-BT710ABE",
+    "compatibleDevices": [
+      "A10s",
+      "A11",
+      "A20s",
+      "A21"
+    ]
+  },
+  {
+    "brand": "Samsung",
+    "category": "cat_batteries",
+    "subCategory": "",
+    "partName": "EB-BT975ABY",
+    "compatibleDevices": [
+      "Galaxy Tab S7 FE",
+      "Galaxy Tab S7 Plus"
+    ]
+  },
+  {
+    "brand": "Samsung",
+    "category": "cat_batteries",
+    "subCategory": "",
+    "partName": "EB-BX818ABY",
+    "compatibleDevices": [
+      "Galaxy Tab S9 FE Plus",
+      "Galaxy Tab S9 Plus"
     ]
   },
   {
@@ -124,6 +291,41 @@
     "brand": "Samsung",
     "category": "cat_batteries",
     "subCategory": "",
+    "partName": "Samsung Galaxy M30s",
+    "compatibleDevices": [
+      "Samsung Galaxy F12",
+      "Samsung Galaxy F41",
+      "Samsung Galaxy M21",
+      "Samsung Galaxy M21s",
+      "Samsung Galaxy M30s",
+      "Samsung Galaxy M31"
+    ]
+  },
+  {
+    "brand": "Samsung",
+    "category": "cat_batteries",
+    "subCategory": "",
+    "partName": "Samsung Galaxy M51",
+    "compatibleDevices": [
+      "Samsung Galaxy M51",
+      "Samsung Galaxy M62"
+    ]
+  },
+  {
+    "brand": "Samsung",
+    "category": "cat_batteries",
+    "subCategory": "",
+    "partName": "SP3676B1A",
+    "compatibleDevices": [
+      "Galaxy Tab",
+      "Galaxy Tab2",
+      "Galaxy Note"
+    ]
+  },
+  {
+    "brand": "Samsung",
+    "category": "cat_batteries",
+    "subCategory": "",
     "partName": "WT-S-N28",
     "compatibleDevices": [
       "A05",
@@ -140,134 +342,6 @@
       "A04",
       "M04",
       "A14 5G"
-    ]
-  },
-  {
-    "brand": "Samsung",
-    "category": "cat_batteries",
-    "subCategory": "",
-    "partName": "EB-BA336ABY",
-    "compatibleDevices": [
-      "A33 5G",
-      "A53 5G"
-    ]
-  },
-  {
-    "brand": "Samsung",
-    "category": "cat_batteries",
-    "subCategory": "",
-    "partName": "EB-BA750ABU",
-    "compatibleDevices": [
-      "A10",
-      "M10",
-      "A7 ( 2018 )",
-      "A6s",
-      "A8s",
-      "A9 PRO",
-      "A60s"
-    ]
-  },
-  {
-    "brand": "Samsung",
-    "category": "cat_batteries",
-    "subCategory": "",
-    "partName": "EB-BM207ABY",
-    "compatibleDevices": [
-      "M20",
-      "M20s",
-      "M21",
-      "M21s",
-      "M30",
-      "M30s",
-      "M31",
-      "F41"
-    ]
-  },
-  {
-    "brand": "Samsung",
-    "category": "cat_batteries",
-    "subCategory": "",
-    "partName": "BE-BA520ABE | BE-BJ530ABE",
-    "compatibleDevices": [
-      "A5 2017 ( A520 )",
-      "j5 2017  ( j530 )"
-    ]
-  },
-  {
-    "brand": "Samsung",
-    "category": "cat_batteries",
-    "subCategory": "",
-    "partName": "EB-BM526ABS",
-    "compatibleDevices": [
-      "A23",
-      "A23 5G",
-      "A73 5G",
-      "M23",
-      "M33",
-      "M52",
-      "M53 5G"
-    ]
-  },
-  {
-    "brand": "Samsung",
-    "category": "cat_batteries",
-    "subCategory": "",
-    "partName": "EB-BA426ABY",
-    "compatibleDevices": [
-      "EB-BM325ABN",
-      "M22",
-      "M32 4G",
-      "A42 5G",
-      "A32 5G",
-      "A72"
-    ]
-  },
-  {
-    "brand": "Samsung",
-    "category": "cat_batteries",
-    "subCategory": "",
-    "partName": "EB-BA166ABY",
-    "compatibleDevices": [
-      "A16",
-      "A16 5G",
-      "A17 4G",
-      "A17 5G",
-      "A26"
-    ]
-  },
-  {
-    "brand": "Samsung",
-    "category": "cat_batteries",
-    "subCategory": "",
-    "partName": "EB-BA546ABY",
-    "compatibleDevices": [
-      "A25 5G",
-      "A34 5G",
-      "A35 5G",
-      "A54 5G",
-      "A55 5G"
-    ]
-  },
-  {
-    "brand": "Samsung",
-    "category": "cat_batteries",
-    "subCategory": "",
-    "partName": "EB-BG781ABY",
-    "compatibleDevices": [
-      "A52 4G",
-      "A52 5G",
-      "A52s 5G",
-      "S20 FE"
-    ]
-  },
-  {
-    "brand": "Samsung",
-    "category": "cat_batteries",
-    "subCategory": "",
-    "partName": "BA566ASE",
-    "compatibleDevices": [
-      "A36 5G",
-      "A56 5G"
     ]
   },
   {
@@ -317,6 +391,40 @@
     "brand": "Xiaomi",
     "category": "cat_batteries",
     "subCategory": "",
+    "partName": "BM3B",
+    "compatibleDevices": [
+      "Xiaomi Mi Mix 2",
+      "Xiaomi Mi Mix 2S",
+      "Mi Mix Evo"
+    ]
+  },
+  {
+    "brand": "Xiaomi",
+    "category": "cat_batteries",
+    "subCategory": "",
+    "partName": "BM47",
+    "compatibleDevices": [
+      "Redmi 3",
+      "Redmi 3 Pro",
+      "Redmi 3S",
+      "Redmi 3S Prime",
+      "Redmi 4X"
+    ]
+  },
+  {
+    "brand": "Xiaomi",
+    "category": "cat_batteries",
+    "subCategory": "",
+    "partName": "BM4F",
+    "compatibleDevices": [
+      "Xiaomi Mi 9 Lite",
+      "Xiaomi Mi A3"
+    ]
+  },
+  {
+    "brand": "Xiaomi",
+    "category": "cat_batteries",
+    "subCategory": "",
     "partName": "BM4P",
     "compatibleDevices": [
       "POCO X2",
@@ -326,7 +434,297 @@
       "K30i 5G",
       "K30 5G Racing",
       "K30 5G Racing Edition",
-      "K30 5G Speed Edition"
+      "K30 5G Speed Edition",
+      "Redmi K30",
+      "K30i 4G"
+    ]
+  },
+  {
+    "brand": "Xiaomi",
+    "category": "cat_batteries",
+    "subCategory": "",
+    "partName": "BM4Q",
+    "compatibleDevices": [
+      "Redmi K30 Pro",
+      "Poco F2 Pro"
+    ]
+  },
+  {
+    "brand": "Xiaomi",
+    "category": "cat_batteries",
+    "subCategory": "",
+    "partName": "BM4U",
+    "compatibleDevices": [
+      "Redmi K30 Ultra",
+      "K30",
+      "Supreme Version"
+    ]
+  },
+  {
+    "brand": "Xiaomi",
+    "category": "cat_batteries",
+    "subCategory": "",
+    "partName": "BM4W",
+    "compatibleDevices": [
+      "Redmi Note 9 Pro 5G",
+      "Xiaomi Mi 10T Lite"
+    ]
+  },
+  {
+    "brand": "Xiaomi",
+    "category": "cat_batteries",
+    "subCategory": "",
+    "partName": "BM4Y",
+    "compatibleDevices": [
+      "POCO F3",
+      "K40",
+      "K40 PRO",
+      "K40 PRO Plus",
+      "K40 Ultra",
+      "11x",
+      "11x PRO"
+    ]
+  },
+  {
+    "brand": "Xiaomi",
+    "category": "cat_batteries",
+    "subCategory": "",
+    "partName": "BM53",
+    "compatibleDevices": [
+      "mi 10T",
+      "mi 10T PRO"
+    ]
+  },
+  {
+    "brand": "Xiaomi",
+    "category": "cat_batteries",
+    "subCategory": "",
+    "partName": "BM54",
+    "compatibleDevices": [
+      "Xiaomi Redmi Note 9",
+      "Redmi Note 9T"
+    ]
+  },
+  {
+    "brand": "Xiaomi",
+    "category": "cat_batteries",
+    "subCategory": "",
+    "partName": "BM55",
+    "compatibleDevices": [
+      "Xiaomi Mi 11 Pro",
+      "Xiaomi Mi 11 Ultra"
+    ]
+  },
+  {
+    "brand": "Xiaomi",
+    "category": "cat_batteries",
+    "subCategory": "",
+    "partName": "BM56",
+    "compatibleDevices": [
+      "POCO F3 GT",
+      "K40"
+    ]
+  },
+  {
+    "brand": "Xiaomi",
+    "category": "cat_batteries",
+    "subCategory": "",
+    "partName": "BM57",
+    "compatibleDevices": [
+      "POCO X3 GT",
+      "Redmi Note 10 PRO ( china )"
+    ]
+  },
+  {
+    "brand": "Xiaomi",
+    "category": "cat_batteries",
+    "subCategory": "",
+    "partName": "BM5G",
+    "compatibleDevices": [
+      "POCO X4 GT",
+      "NOTE 11T PRO",
+      "K50i"
+    ]
+  },
+  {
+    "brand": "Xiaomi",
+    "category": "cat_batteries",
+    "subCategory": "",
+    "partName": "BM5J",
+    "compatibleDevices": [
+      "Mi 12T",
+      "Mi 12T PRO",
+      "K50 Ultra"
+    ]
+  },
+  {
+    "brand": "Xiaomi",
+    "category": "cat_batteries",
+    "subCategory": "",
+    "partName": "BM5R",
+    "compatibleDevices": [
+      "Redmi 12 5G",
+      "POCO M6 PRO 5G"
+    ]
+  },
+  {
+    "brand": "Xiaomi",
+    "category": "cat_batteries",
+    "subCategory": "",
+    "partName": "BM5s",
+    "compatibleDevices": [
+      "Redmi K60 Ultra",
+      "Redmi 13T PRO"
+    ]
+  },
+  {
+    "brand": "Xiaomi",
+    "category": "cat_batteries",
+    "subCategory": "",
+    "partName": "BM5T",
+    "compatibleDevices": [
+      "NOTE 13 PRO 4G",
+      "POCO M6 PRO 4G",
+      "POCO X6 PRO 5G",
+      "mi 13T"
+    ]
+  },
+  {
+    "brand": "Xiaomi",
+    "category": "cat_batteries",
+    "subCategory": "",
+    "partName": "BM5V",
+    "compatibleDevices": [
+      "Note 13 Pro 5G",
+      "POCO X6 5G"
+    ]
+  },
+  {
+    "brand": "Xiaomi",
+    "category": "cat_batteries",
+    "subCategory": "",
+    "partName": "BM5W",
+    "compatibleDevices": [
+      "POCO F6 PRO 5G",
+      "XIAOMI 14T PRO",
+      "Mi K70 PRO"
+    ]
+  },
+  {
+    "brand": "Xiaomi",
+    "category": "cat_batteries",
+    "subCategory": "",
+    "partName": "BN31",
+    "compatibleDevices": [
+      "Mi A1",
+      "Redmi Note 5A"
+    ]
+  },
+  {
+    "brand": "Xiaomi",
+    "category": "cat_batteries",
+    "subCategory": "",
+    "partName": "BN36",
+    "compatibleDevices": [
+      "Xiaomi Mi 6X",
+      "Mi A2"
+    ]
+  },
+  {
+    "brand": "Xiaomi",
+    "category": "cat_batteries",
+    "subCategory": "",
+    "partName": "BN37",
+    "compatibleDevices": [
+      "Redmi 6",
+      "Xiaomi Redmi 6",
+      "Redmi 6A"
+    ]
+  },
+  {
+    "brand": "Xiaomi",
+    "category": "cat_batteries",
+    "subCategory": "",
+    "partName": "BN43",
+    "compatibleDevices": [
+      "Redmi Note 4",
+      "Redmi Note 4X"
+    ]
+  },
+  {
+    "brand": "Xiaomi",
+    "category": "cat_batteries",
+    "subCategory": "",
+    "partName": "BN45",
+    "compatibleDevices": [
+      "Redmi Note 5 Pro",
+      "Redmi Note 6 Pro"
+    ]
+  },
+  {
+    "brand": "Xiaomi",
+    "category": "cat_batteries",
+    "subCategory": "",
+    "partName": "BN46",
+    "compatibleDevices": [
+      "BN46",
+      "Redmi 7",
+      "NOTE 6",
+      "NOTE 8",
+      "NOTE 8T",
+      "Redmi Note 5A",
+      "Redmi Note 8",
+      "Redmi Note 8T"
+    ]
+  },
+  {
+    "brand": "Xiaomi",
+    "category": "cat_batteries",
+    "subCategory": "",
+    "partName": "BN47",
+    "compatibleDevices": [
+      "Redmi 6 Pro",
+      "Xiaomi Mi A2 Lite (Redmi 6 Pro)"
+    ]
+  },
+  {
+    "brand": "Xiaomi",
+    "category": "cat_batteries",
+    "subCategory": "",
+    "partName": "BN4A",
+    "compatibleDevices": [
+      "Redmi Note 7",
+      "Redmi Note 7 Pro"
+    ]
+  },
+  {
+    "brand": "Xiaomi",
+    "category": "cat_batteries",
+    "subCategory": "",
+    "partName": "BN51",
+    "compatibleDevices": [
+      "Redmi 8",
+      "Redmi 8A"
+    ]
+  },
+  {
+    "brand": "Xiaomi",
+    "category": "cat_batteries",
+    "subCategory": "",
+    "partName": "BN53",
+    "compatibleDevices": [
+      "Note 9 PRO",
+      "Note 10 Pro 4G"
+    ]
+  },
+  {
+    "brand": "Xiaomi",
+    "category": "cat_batteries",
+    "subCategory": "",
+    "partName": "BN54",
+    "compatibleDevices": [
+      "Redmi Note 9 5G",
+      "Redmi 10X 4G"
     ]
   },
   {
@@ -351,224 +749,23 @@
     "brand": "Xiaomi",
     "category": "cat_batteries",
     "subCategory": "",
-    "partName": "BM56",
-    "compatibleDevices": [
-      "POCO F3 GT",
-      "K40"
-    ]
-  },
-  {
-    "brand": "Xiaomi",
-    "category": "cat_batteries",
-    "subCategory": "",
-    "partName": "BN5Q",
-    "compatibleDevices": [
-      "Redmi 13C",
-      "POCO C65",
-      "POCO M6 5G"
-    ]
-  },
-  {
-    "brand": "Xiaomi",
-    "category": "cat_batteries",
-    "subCategory": "",
-    "partName": "BN5K",
-    "compatibleDevices": [
-      "Redmi 12C",
-      "POCO C55",
-      "Redmi 13C"
-    ]
-  },
-  {
-    "brand": "Xiaomi",
-    "category": "cat_batteries",
-    "subCategory": "",
-    "partName": "BM53",
-    "compatibleDevices": [
-      "mi 10T",
-      "mi 10T PRO"
-    ]
-  },
-  {
-    "brand": "Xiaomi",
-    "category": "cat_batteries",
-    "subCategory": "",
-    "partName": "BN5H",
-    "compatibleDevices": [
-      "POCO M4 5G",
-      "POCO M5",
-      "Redmi 10E"
-    ]
-  },
-  {
-    "brand": "Xiaomi",
-    "category": "cat_batteries",
-    "subCategory": "",
-    "partName": "BP4K",
-    "compatibleDevices": [
-      "POCO X5 PRO 5G",
-      "NOTE 12T",
-      "NOTE 12 PRO"
-    ]
-  },
-  {
-    "brand": "Xiaomi",
-    "category": "cat_batteries",
-    "subCategory": "",
-    "partName": "BM5J",
-    "compatibleDevices": [
-      "Mi 12T",
-      "Mi 12T PRO",
-      "K50 Ultra"
-    ]
-  },
-  {
-    "brand": "Xiaomi",
-    "category": "cat_batteries",
-    "subCategory": "",
-    "partName": "BM5G",
-    "compatibleDevices": [
-      "POCO X4 GT",
-      "NOTE 11T PRO",
-      "K50i"
-    ]
-  },
-  {
-    "brand": "Xiaomi",
-    "category": "cat_batteries",
-    "subCategory": "",
-    "partName": "BM5V",
-    "compatibleDevices": [
-      "Note 13 Pro 5G",
-      "POCO X6 5G"
-    ]
-  },
-  {
-    "brand": "Xiaomi",
-    "category": "cat_batteries",
-    "subCategory": "",
-    "partName": "BM5R",
-    "compatibleDevices": [
-      "Redmi 12 5G",
-      "POCO M6 PRO 5G"
-    ]
-  },
-  {
-    "brand": "Xiaomi",
-    "category": "cat_batteries",
-    "subCategory": "",
-    "partName": "BM4Q",
-    "compatibleDevices": [
-      "Redmi K30 Pro",
-      "Poco F2 Pro"
-    ]
-  },
-  {
-    "brand": "Xiaomi",
-    "category": "cat_batteries",
-    "subCategory": "",
-    "partName": "BM4P",
-    "compatibleDevices": [
-      "Redmi K30",
-      "K30i 4G",
-      "K30i 5G"
-    ]
-  },
-  {
-    "brand": "Xiaomi",
-    "category": "cat_batteries",
-    "subCategory": "",
-    "partName": "BN54",
-    "compatibleDevices": [
-      "Redmi Note 9 5G",
-      "Redmi 10X 4G"
-    ]
-  },
-  {
-    "brand": "Xiaomi",
-    "category": "cat_batteries",
-    "subCategory": "",
-    "partName": "BM4U",
-    "compatibleDevices": [
-      "Redmi K30 Ultra",
-      "K30",
-      "Supreme Version"
-    ]
-  },
-  {
-    "brand": "Xiaomi",
-    "category": "cat_batteries",
-    "subCategory": "",
-    "partName": "BN53",
-    "compatibleDevices": [
-      "Note 9 PRO",
-      "Note 10 Pro 4G"
-    ]
-  },
-  {
-    "brand": "Xiaomi",
-    "category": "cat_batteries",
-    "subCategory": "",
-    "partName": "BN51",
-    "compatibleDevices": [
-      "Redmi 8",
-      "Redmi 8A"
-    ]
-  },
-  {
-    "brand": "Xiaomi",
-    "category": "cat_batteries",
-    "subCategory": "",
-    "partName": "BP41",
-    "compatibleDevices": [
-      "Redmi K20",
-      "Redmi 9T"
-    ]
-  },
-  {
-    "brand": "Xiaomi",
-    "category": "cat_batteries",
-    "subCategory": "",
-    "partName": "BP40",
-    "compatibleDevices": [
-      "Redmi K20 PRO",
-      "Redmi 9T PRO"
-    ]
-  },
-  {
-    "brand": "Xiaomi",
-    "category": "cat_batteries",
-    "subCategory": "",
-    "partName": "Redmi",
-    "compatibleDevices": [
-      "BN46",
-      "Redmi 7",
-      "NOTE 6",
-      "NOTE 8",
-      "NOTE 8T"
-    ]
-  },
-  {
-    "brand": "Xiaomi",
-    "category": "cat_batteries",
-    "subCategory": "",
-    "partName": "BN62",
-    "compatibleDevices": [
-      "Redmi Note 9 4G",
-      "Redmi 9 Power",
-      "Redmi 9T",
-      "POCO M3"
-    ]
-  },
-  {
-    "brand": "Xiaomi",
-    "category": "cat_batteries",
-    "subCategory": "",
     "partName": "BN57",
     "compatibleDevices": [
       "POCO X3",
       "POCO X3 PRO",
       "POCO X3 NFC"
+    ]
+  },
+  {
+    "brand": "Xiaomi",
+    "category": "cat_batteries",
+    "subCategory": "",
+    "partName": "BN59",
+    "compatibleDevices": [
+      "NOTE 10",
+      "NOTE 10s",
+      "NOTE 10 PRO",
+      "POCO M5s"
     ]
   },
   {
@@ -588,77 +785,21 @@
     "brand": "Xiaomi",
     "category": "cat_batteries",
     "subCategory": "",
-    "partName": "BM4Y",
+    "partName": "BN5C",
     "compatibleDevices": [
-      "POCO F3",
-      "K40",
-      "K40 PRO",
-      "K40 PRO Plus",
-      "K40 Ultra",
-      "11x",
-      "11x PRO"
+      "Poco M4 Pro 5G",
+      "Redmi Note 11T 5G"
     ]
   },
   {
     "brand": "Xiaomi",
     "category": "cat_batteries",
     "subCategory": "",
-    "partName": "BN5F",
+    "partName": "BN5D",
     "compatibleDevices": [
-      "Redmi A2",
-      "Redmi A2 Plus",
-      "POCO C51"
-    ]
-  },
-  {
-    "brand": "Xiaomi",
-    "category": "cat_batteries",
-    "subCategory": "",
-    "partName": "BP47",
-    "compatibleDevices": [
-      "Redmi 11i 5G",
-      "Redmi Note 11 PRO Plus"
-    ]
-  },
-  {
-    "brand": "Xiaomi",
-    "category": "cat_batteries",
-    "subCategory": "",
-    "partName": "BM57",
-    "compatibleDevices": [
-      "POCO X3 GT",
-      "Redmi Note 10 PRO ( china )"
-    ]
-  },
-  {
-    "brand": "Xiaomi",
-    "category": "cat_batteries",
-    "subCategory": "",
-    "partName": "BN5V",
-    "compatibleDevices": [
-      "POCO X7",
-      "REDMI NOTE 14 PRO 5G"
-    ]
-  },
-  {
-    "brand": "Xiaomi",
-    "category": "cat_batteries",
-    "subCategory": "",
-    "partName": "BM5W",
-    "compatibleDevices": [
-      "POCO F6 PRO 5G",
-      "XIAOMI 14T PRO",
-      "Mi K70 PRO"
-    ]
-  },
-  {
-    "brand": "Xiaomi",
-    "category": "cat_batteries",
-    "subCategory": "",
-    "partName": "BN5X",
-    "compatibleDevices": [
-      "Redmi 14C",
-      "POCO C75"
+      "Poco M4 Pro",
+      "Redmi Note 11",
+      "Redmi Note 12S"
     ]
   },
   {
@@ -677,22 +818,64 @@
     "brand": "Xiaomi",
     "category": "cat_batteries",
     "subCategory": "",
-    "partName": "BM5T",
+    "partName": "BN5F",
     "compatibleDevices": [
-      "NOTE 13 PRO 4G",
-      "POCO M6 PRO 4G",
-      "POCO X6 PRO 5G",
-      "mi 13T"
+      "Redmi A2",
+      "Redmi A2 Plus",
+      "POCO C51"
     ]
   },
   {
     "brand": "Xiaomi",
     "category": "cat_batteries",
     "subCategory": "",
-    "partName": "BM5s",
+    "partName": "BN5G",
     "compatibleDevices": [
-      "Redmi K60 Ultra",
-      "Redmi 13T PRO"
+      "Redmi 10A",
+      "Redmi 10C"
+    ]
+  },
+  {
+    "brand": "Xiaomi",
+    "category": "cat_batteries",
+    "subCategory": "",
+    "partName": "BN5H",
+    "compatibleDevices": [
+      "POCO M4 5G",
+      "POCO M5",
+      "Redmi 10E"
+    ]
+  },
+  {
+    "brand": "Xiaomi",
+    "category": "cat_batteries",
+    "subCategory": "",
+    "partName": "BN5K",
+    "compatibleDevices": [
+      "Redmi 12C",
+      "POCO C55",
+      "Redmi 13C"
+    ]
+  },
+  {
+    "brand": "Xiaomi",
+    "category": "cat_batteries",
+    "subCategory": "",
+    "partName": "BN5Q",
+    "compatibleDevices": [
+      "Redmi 13C",
+      "POCO C65",
+      "POCO M6 5G"
+    ]
+  },
+  {
+    "brand": "Xiaomi",
+    "category": "cat_batteries",
+    "subCategory": "",
+    "partName": "BN5R",
+    "compatibleDevices": [
+      "Poco C61",
+      "Redmi A3"
     ]
   },
   {
@@ -709,12 +892,143 @@
     "brand": "Xiaomi",
     "category": "cat_batteries",
     "subCategory": "",
-    "partName": "BN59",
+    "partName": "BN5V",
     "compatibleDevices": [
-      "NOTE 10",
-      "NOTE 10s",
-      "NOTE 10 PRO",
-      "POCO M5s"
+      "POCO X7",
+      "REDMI NOTE 14 PRO 5G"
+    ]
+  },
+  {
+    "brand": "Xiaomi",
+    "category": "cat_batteries",
+    "subCategory": "",
+    "partName": "BN5X",
+    "compatibleDevices": [
+      "Redmi 14C",
+      "POCO C75"
+    ]
+  },
+  {
+    "brand": "Xiaomi",
+    "category": "cat_batteries",
+    "subCategory": "",
+    "partName": "BN62",
+    "compatibleDevices": [
+      "Redmi Note 9 4G",
+      "Redmi 9 Power",
+      "Redmi 9T",
+      "POCO M3"
+    ]
+  },
+  {
+    "brand": "Xiaomi",
+    "category": "cat_batteries",
+    "subCategory": "",
+    "partName": "BP40",
+    "compatibleDevices": [
+      "Redmi K20 PRO",
+      "Redmi 9T PRO"
+    ]
+  },
+  {
+    "brand": "Xiaomi",
+    "category": "cat_batteries",
+    "subCategory": "",
+    "partName": "BP41",
+    "compatibleDevices": [
+      "Redmi K20",
+      "Redmi 9T"
+    ]
+  },
+  {
+    "brand": "Xiaomi",
+    "category": "cat_batteries",
+    "subCategory": "",
+    "partName": "BP46",
+    "compatibleDevices": [
+      "Xiaomi 12",
+      "Xiaomi 12X"
+    ]
+  },
+  {
+    "brand": "Xiaomi",
+    "category": "cat_batteries",
+    "subCategory": "",
+    "partName": "BP47",
+    "compatibleDevices": [
+      "Redmi 11i 5G",
+      "Redmi Note 11 PRO Plus"
+    ]
+  },
+  {
+    "brand": "Xiaomi",
+    "category": "cat_batteries",
+    "subCategory": "",
+    "partName": "BP48",
+    "compatibleDevices": [
+      "Poco F4 GT",
+      "Redmi K50 Gaming"
+    ]
+  },
+  {
+    "brand": "Xiaomi",
+    "category": "cat_batteries",
+    "subCategory": "",
+    "partName": "BP49",
+    "compatibleDevices": [
+      "Xiaomi Poco F4",
+      "Xiaomi Redmi K40S"
+    ]
+  },
+  {
+    "brand": "Xiaomi",
+    "category": "cat_batteries",
+    "subCategory": "",
+    "partName": "BP4B",
+    "compatibleDevices": [
+      "Xiaomi 12 Lite",
+      "Xiaomi 12S"
+    ]
+  },
+  {
+    "brand": "Xiaomi",
+    "category": "cat_batteries",
+    "subCategory": "",
+    "partName": "BP4K",
+    "compatibleDevices": [
+      "POCO X5 PRO 5G",
+      "NOTE 12T",
+      "NOTE 12 PRO"
+    ]
+  },
+  {
+    "brand": "Xiaomi",
+    "category": "cat_batteries",
+    "subCategory": "",
+    "partName": "BP52",
+    "compatibleDevices": [
+      "Poco F6",
+      "Redmi Turbo 3"
+    ]
+  },
+  {
+    "brand": "Xiaomi",
+    "category": "cat_batteries",
+    "subCategory": "",
+    "partName": "Poco C40",
+    "compatibleDevices": [
+      "Poco C40",
+      "Redmi 10 Power"
+    ]
+  },
+  {
+    "brand": "Xiaomi",
+    "category": "cat_batteries",
+    "subCategory": "",
+    "partName": "Xiaomi Mi A2 (Mi 6X)",
+    "compatibleDevices": [
+      "Xiaomi Mi 6X",
+      "Xiaomi Mi A2 (Mi 6X)"
     ]
   },
   {
@@ -751,7 +1065,75 @@
       "P8 Lite 2017",
       "Nova 2 Lite",
       "Nova 3E",
-      "HONOR 9 Lite"
+      "HONOR 9 Lite",
+      "Honor 7A",
+      "Honor 9N",
+      "Huawei P20 lite"
+    ]
+  },
+  {
+    "brand": "Honor + Huawei",
+    "category": "cat_batteries",
+    "subCategory": "",
+    "partName": "HB386280ECW",
+    "compatibleDevices": [
+      "Honor 9",
+      "Honor 10"
+    ]
+  },
+  {
+    "brand": "Honor + Huawei",
+    "category": "cat_batteries",
+    "subCategory": "",
+    "partName": "HB386589ECW",
+    "compatibleDevices": [
+      "HUAWEI P10 PLUS",
+      "MATE 20 LITE",
+      "MAIMANG 7",
+      "HONOR VIEW 10",
+      "HONOR V10",
+      "HONOR 8X",
+      "HONOR VIEW 10 LITE",
+      "HONOR PLAY",
+      "HONOR 20 Play",
+      "HONOR 20",
+      "NOVA 5T",
+      "HONOR 9X LITE"
+    ]
+  },
+  {
+    "brand": "Honor + Huawei",
+    "category": "cat_batteries",
+    "subCategory": "",
+    "partName": "HB396285ECW",
+    "compatibleDevices": [
+      "Honor 10",
+      "Huawei P20"
+    ]
+  },
+  {
+    "brand": "Honor + Huawei",
+    "category": "cat_batteries",
+    "subCategory": "",
+    "partName": "HB396481EBC",
+    "compatibleDevices": [
+      "Huawei G8",
+      "Huawei GR5",
+      "Honor 5A",
+      "Honor 5X",
+      "Huawei Y6 II"
+    ]
+  },
+  {
+    "brand": "Honor + Huawei",
+    "category": "cat_batteries",
+    "subCategory": "",
+    "partName": "HB396689ECW",
+    "compatibleDevices": [
+      "Huawei Enjoy 7 Plus",
+      "Huawei Mate 9",
+      "Huawei Mate 9 Pro",
+      "Huawei Y7 Prime"
     ]
   },
   {
@@ -807,6 +1189,17 @@
     "brand": "Honor + Huawei",
     "category": "cat_batteries",
     "subCategory": "",
+    "partName": "HB426493EFW",
+    "compatibleDevices": [
+      "HONOR 50 SE",
+      "HUAWEI Nova 9 SE",
+      "HUAWEI Nova 10"
+    ]
+  },
+  {
+    "brand": "Honor + Huawei",
+    "category": "cat_batteries",
+    "subCategory": "",
     "partName": "HB446486ECW",
     "compatibleDevices": [
       "Y9 PRIME 2019",
@@ -824,22 +1217,12 @@
     "brand": "Honor + Huawei",
     "category": "cat_batteries",
     "subCategory": "",
-    "partName": "HB516586EIW",
+    "partName": "HB456493EGW",
     "compatibleDevices": [
-      "HONOR 300 PRO",
-      "HONOR 300 ULTRA"
-    ]
-  },
-  {
-    "brand": "Honor + Huawei",
-    "category": "cat_batteries",
-    "subCategory": "",
-    "partName": "HB496590EFW",
-    "compatibleDevices": [
-      "HONOR X6 2022",
-      "HONOR X7 2022",
-      "HONOR X8 5G",
-      "HONOR Play 20"
+      "HUAWEI NOVA 10SE",
+      "HUAWEI NOVA 11SE",
+      "HUAWEI NOVA 12SE",
+      "HUAWEI NOVA 11"
     ]
   },
   {
@@ -851,47 +1234,6 @@
       "HONOR 50",
       "HONOR 60 SE",
       "HUAWEI Nova 9"
-    ]
-  },
-  {
-    "brand": "Honor + Huawei",
-    "category": "cat_batteries",
-    "subCategory": "",
-    "partName": "HB486686ECW",
-    "compatibleDevices": [
-      "Enjoy 20 Plus",
-      "Y9A"
-    ]
-  },
-  {
-    "brand": "Honor + Huawei",
-    "category": "cat_batteries",
-    "subCategory": "",
-    "partName": "HB536896EFW",
-    "compatibleDevices": [
-      "Enjoy 50",
-      "Maimang 11",
-      "Nova Y70"
-    ]
-  },
-  {
-    "brand": "Honor + Huawei",
-    "category": "cat_batteries",
-    "subCategory": "",
-    "partName": "HB386589ECW",
-    "compatibleDevices": [
-      "HUAWEI P10 PLUS",
-      "MATE 20 LITE",
-      "MAIMANG 7",
-      "HONOR VIEW 10",
-      "HONOR V10",
-      "HONOR 8X",
-      "HONOR VIEW 10 LITE",
-      "HONOR PLAY",
-      "HONOR 20 Play",
-      "HONOR 20",
-      "NOVA 5T",
-      "HONOR 9X LITE"
     ]
   },
   {
@@ -912,6 +1254,16 @@
     "brand": "Honor + Huawei",
     "category": "cat_batteries",
     "subCategory": "",
+    "partName": "HB486486ECW",
+    "compatibleDevices": [
+      "Huawei Mate 20 Pro",
+      "Huawei P30 Pro"
+    ]
+  },
+  {
+    "brand": "Honor + Huawei",
+    "category": "cat_batteries",
+    "subCategory": "",
     "partName": "HB486492EGW",
     "compatibleDevices": [
       "HONOR 80",
@@ -923,121 +1275,21 @@
     "brand": "Honor + Huawei",
     "category": "cat_batteries",
     "subCategory": "",
-    "partName": "HB526694EHW",
+    "partName": "HB486586ECW",
     "compatibleDevices": [
-      "HB526694EHW",
-      "HONOR X9B 2024",
-      "HONOR X50",
-      "HONOR Magic 6 Lite 5G"
+      "Huawei Mate 30",
+      "Huawei Nova 7i",
+      "Huawei P40 lite"
     ]
   },
   {
     "brand": "Honor + Huawei",
     "category": "cat_batteries",
     "subCategory": "",
-    "partName": "HB526488EEW",
+    "partName": "HB486686ECW",
     "compatibleDevices": [
-      "P SMART 2021",
-      "Y7a",
-      "Y6P 2020",
-      "Enjoy 20 SE",
-      "HONOR 10X Lite"
-    ]
-  },
-  {
-    "brand": "Honor + Huawei",
-    "category": "cat_batteries",
-    "subCategory": "",
-    "partName": "HB506492EFW",
-    "compatibleDevices": [
-      "HONOR X9A",
-      "HONOR Magic 5 Lite 5G"
-    ]
-  },
-  {
-    "brand": "Honor + Huawei",
-    "category": "cat_batteries",
-    "subCategory": "",
-    "partName": "HB5066A1EGW",
-    "compatibleDevices": [
-      "HONOR X7A 2023",
-      "HONOR Play 40 Plus",
-      "HONOR Play 7T"
-    ]
-  },
-  {
-    "brand": "Honor + Huawei",
-    "category": "cat_batteries",
-    "subCategory": "",
-    "partName": "HB5470A3EHW",
-    "compatibleDevices": [
-      "HUAWEI Nova Y91",
-      "Enjoy 60x"
-    ]
-  },
-  {
-    "brand": "Honor + Huawei",
-    "category": "cat_batteries",
-    "subCategory": "",
-    "partName": "HB536378EEW",
-    "compatibleDevices": [
-      "HUAWEI P40 PRO",
-      "MATE 40",
-      "MATE 40E"
-    ]
-  },
-  {
-    "brand": "Honor + Huawei",
-    "category": "cat_batteries",
-    "subCategory": "",
-    "partName": "HB516578EFW",
-    "compatibleDevices": [
-      "HUAWEI P50",
-      "HUAWEI P50E"
-    ]
-  },
-  {
-    "brand": "Honor + Huawei",
-    "category": "cat_batteries",
-    "subCategory": "",
-    "partName": "HB546779EGW",
-    "compatibleDevices": [
-      "HUAWEI MATE 50 PRO",
-      "MATE 50 RS PORSCHE DESIGN"
-    ]
-  },
-  {
-    "brand": "Honor + Huawei",
-    "category": "cat_batteries",
-    "subCategory": "",
-    "partName": "HB426493EFW",
-    "compatibleDevices": [
-      "HONOR 50 SE",
-      "HUAWEI Nova 9 SE",
-      "HUAWEI Nova 10"
-    ]
-  },
-  {
-    "brand": "Honor + Huawei",
-    "category": "cat_batteries",
-    "subCategory": "",
-    "partName": "HB456493EGW",
-    "compatibleDevices": [
-      "HUAWEI NOVA 10SE",
-      "HUAWEI NOVA 11SE",
-      "HUAWEI NOVA 12SE",
-      "HUAWEI NOVA 11"
-    ]
-  },
-  {
-    "brand": "Honor + Huawei",
-    "category": "cat_batteries",
-    "subCategory": "",
-    "partName": "HB506593EFW",
-    "compatibleDevices": [
-      "HUAWEI Nova 10 PRO",
-      "HUAWEI NOVA 11 PRO",
-      "HUAWEI NOVA 11 ULTRA"
+      "Enjoy 20 Plus",
+      "Y9A"
     ]
   },
   {
@@ -1057,6 +1309,50 @@
     "brand": "Honor + Huawei",
     "category": "cat_batteries",
     "subCategory": "",
+    "partName": "HB496590EFW",
+    "compatibleDevices": [
+      "HONOR X6 2022",
+      "HONOR X7 2022",
+      "HONOR X8 5G",
+      "HONOR Play 20"
+    ]
+  },
+  {
+    "brand": "Honor + Huawei",
+    "category": "cat_batteries",
+    "subCategory": "",
+    "partName": "HB506492EFW",
+    "compatibleDevices": [
+      "HONOR X9A",
+      "HONOR Magic 5 Lite 5G"
+    ]
+  },
+  {
+    "brand": "Honor + Huawei",
+    "category": "cat_batteries",
+    "subCategory": "",
+    "partName": "HB506593EFW",
+    "compatibleDevices": [
+      "HUAWEI Nova 10 PRO",
+      "HUAWEI NOVA 11 PRO",
+      "HUAWEI NOVA 11 ULTRA"
+    ]
+  },
+  {
+    "brand": "Honor + Huawei",
+    "category": "cat_batteries",
+    "subCategory": "",
+    "partName": "HB5066A1EGW",
+    "compatibleDevices": [
+      "HONOR X7A 2023",
+      "HONOR Play 40 Plus",
+      "HONOR Play 7T"
+    ]
+  },
+  {
+    "brand": "Honor + Huawei",
+    "category": "cat_batteries",
+    "subCategory": "",
     "partName": "HB506781EGW",
     "compatibleDevices": [
       "HUAWEI MATE 50",
@@ -1064,30 +1360,250 @@
     ]
   },
   {
-    "brand": "oppo + realme",
+    "brand": "Honor + Huawei",
     "category": "cat_batteries",
     "subCategory": "",
-    "partName": "BLP877",
+    "partName": "HB516578EFW",
     "compatibleDevices": [
-      "Realme 8i",
-      "C30",
-      "C31",
-      "C33",
-      "C35 2020",
-      "V20",
-      "V30"
+      "HUAWEI P50",
+      "HUAWEI P50E"
+    ]
+  },
+  {
+    "brand": "Honor + Huawei",
+    "category": "cat_batteries",
+    "subCategory": "",
+    "partName": "HB516586EIW",
+    "compatibleDevices": [
+      "HONOR 300 PRO",
+      "HONOR 300 ULTRA"
+    ]
+  },
+  {
+    "brand": "Honor + Huawei",
+    "category": "cat_batteries",
+    "subCategory": "",
+    "partName": "HB526488EEW",
+    "compatibleDevices": [
+      "P SMART 2021",
+      "Y7a",
+      "Y6P 2020",
+      "Enjoy 20 SE",
+      "HONOR 10X Lite"
+    ]
+  },
+  {
+    "brand": "Honor + Huawei",
+    "category": "cat_batteries",
+    "subCategory": "",
+    "partName": "HB526694EHW",
+    "compatibleDevices": [
+      "HB526694EHW",
+      "HONOR X9B 2024",
+      "HONOR X50",
+      "HONOR Magic 6 Lite 5G"
+    ]
+  },
+  {
+    "brand": "Honor + Huawei",
+    "category": "cat_batteries",
+    "subCategory": "",
+    "partName": "HB536378EEW",
+    "compatibleDevices": [
+      "HUAWEI P40 PRO",
+      "MATE 40",
+      "MATE 40E"
+    ]
+  },
+  {
+    "brand": "Honor + Huawei",
+    "category": "cat_batteries",
+    "subCategory": "",
+    "partName": "HB536896EFW",
+    "compatibleDevices": [
+      "Enjoy 50",
+      "Maimang 11",
+      "Nova Y70"
+    ]
+  },
+  {
+    "brand": "Honor + Huawei",
+    "category": "cat_batteries",
+    "subCategory": "",
+    "partName": "HB546779EGW",
+    "compatibleDevices": [
+      "HUAWEI MATE 50 PRO",
+      "MATE 50 RS PORSCHE DESIGN"
+    ]
+  },
+  {
+    "brand": "Honor + Huawei",
+    "category": "cat_batteries",
+    "subCategory": "",
+    "partName": "HB5470A3EHW",
+    "compatibleDevices": [
+      "HUAWEI Nova Y91",
+      "Enjoy 60x"
     ]
   },
   {
     "brand": "oppo + realme",
     "category": "cat_batteries",
     "subCategory": "",
-    "partName": "BLP757",
+    "partName": "BLB21",
     "compatibleDevices": [
-      "Realme 6",
-      "6i",
-      "6s",
-      "6 PRO"
+      "Realme C61 4G",
+      "Realme Note 60",
+      "Realme Note 60x"
+    ]
+  },
+  {
+    "brand": "oppo + realme",
+    "category": "cat_batteries",
+    "subCategory": "",
+    "partName": "BLP605",
+    "compatibleDevices": [
+      "Oppo A33",
+      "Oppo A35",
+      "Oppo F1"
+    ]
+  },
+  {
+    "brand": "oppo + realme",
+    "category": "cat_batteries",
+    "subCategory": "",
+    "partName": "BLP615",
+    "compatibleDevices": [
+      "Oppo A35",
+      "Oppo A37"
+    ]
+  },
+  {
+    "brand": "oppo + realme",
+    "category": "cat_batteries",
+    "subCategory": "",
+    "partName": "BLP631",
+    "compatibleDevices": [
+      "Oppo A77",
+      "Oppo F3",
+      "Oppo F5",
+      "Oppo F5 Youth"
+    ]
+  },
+  {
+    "brand": "oppo + realme",
+    "category": "cat_batteries",
+    "subCategory": "",
+    "partName": "BLP639",
+    "compatibleDevices": [
+      "Oppo R11",
+      "Oppo R11 Plus"
+    ]
+  },
+  {
+    "brand": "oppo + realme",
+    "category": "cat_batteries",
+    "subCategory": "",
+    "partName": "BLP645",
+    "compatibleDevices": [
+      "Oppo R11s",
+      "Oppo R11s Plus"
+    ]
+  },
+  {
+    "brand": "oppo + realme",
+    "category": "cat_batteries",
+    "subCategory": "",
+    "partName": "BLP649",
+    "compatibleDevices": [
+      "Oppo A71",
+      "Oppo A83 (2022)"
+    ]
+  },
+  {
+    "brand": "oppo + realme",
+    "category": "cat_batteries",
+    "subCategory": "",
+    "partName": "BLP661",
+    "compatibleDevices": [
+      "Oppo A3 (China)",
+      "Oppo F7"
+    ]
+  },
+  {
+    "brand": "oppo + realme",
+    "category": "cat_batteries",
+    "subCategory": "",
+    "partName": "BLP673",
+    "compatibleDevices": [
+      "A12S",
+      "Oppo A11k",
+      "Oppo A12",
+      "Oppo A31",
+      "Oppo A31 (2020)",
+      "Oppo A3s",
+      "Oppo A5",
+      "Oppo A5 (2020)",
+      "Oppo A5s",
+      "Oppo A7",
+      "Oppo A7n",
+      "Oppo A8",
+      "Realme 2",
+      "Realme C1"
+    ]
+  },
+  {
+    "brand": "oppo + realme",
+    "category": "cat_batteries",
+    "subCategory": "",
+    "partName": "BLP681",
+    "compatibleDevices": [
+      "Oppo F9",
+      "Oppo F9 Pro",
+      "Oppo R17",
+      "Realme 2 Pro",
+      "Realme U1"
+    ]
+  },
+  {
+    "brand": "oppo + realme",
+    "category": "cat_batteries",
+    "subCategory": "",
+    "partName": "BLP693",
+    "compatibleDevices": [
+      "Realme 3",
+      "Realme 3i"
+    ]
+  },
+  {
+    "brand": "oppo + realme",
+    "category": "cat_batteries",
+    "subCategory": "",
+    "partName": "BLP701",
+    "compatibleDevices": [
+      "Oppo K3",
+      "Realme X"
+    ]
+  },
+  {
+    "brand": "oppo + realme",
+    "category": "cat_batteries",
+    "subCategory": "",
+    "partName": "BLP711",
+    "compatibleDevices": [
+      "Oppo A1k",
+      "Realme C2"
+    ]
+  },
+  {
+    "brand": "oppo + realme",
+    "category": "cat_batteries",
+    "subCategory": "",
+    "partName": "BLP727",
+    "compatibleDevices": [
+      "Oppo A11",
+      "Oppo A5 4G",
+      "Oppo A9 2020"
     ]
   },
   {
@@ -1110,32 +1626,20 @@
     "brand": "oppo + realme",
     "category": "cat_batteries",
     "subCategory": "",
-    "partName": "BLP819",
+    "partName": "BLP741",
     "compatibleDevices": [
-      "Reno 5 4G",
-      "Reno 5 Lite",
-      "Reno 5Z"
+      "Realme X2",
+      "Realme XT"
     ]
   },
   {
     "brand": "oppo + realme",
     "category": "cat_batteries",
     "subCategory": "",
-    "partName": "BLP841",
+    "partName": "BLP755",
     "compatibleDevices": [
-      "Realme 8",
-      "Q3",
-      "Q3i"
-    ]
-  },
-  {
-    "brand": "oppo + realme",
-    "category": "cat_batteries",
-    "subCategory": "",
-    "partName": "BLP857",
-    "compatibleDevices": [
-      "Realme GT Neo",
-      "Q3 PRO"
+      "Oppo Find X2 Lite",
+      "Oppo Find X2 Neo"
     ]
   },
   {
@@ -1144,10 +1648,124 @@
     "subCategory": "",
     "partName": "BLP757",
     "compatibleDevices": [
-      "REALME 6",
+      "Realme 6",
+      "6i",
+      "6s",
+      "6 PRO",
       "REALME 6 PRO",
       "REALME 6s",
       "REALME 6i"
+    ]
+  },
+  {
+    "brand": "oppo + realme",
+    "category": "cat_batteries",
+    "subCategory": "",
+    "partName": "BLP765",
+    "compatibleDevices": [
+      "Oppo A91",
+      "Oppo F15"
+    ]
+  },
+  {
+    "brand": "oppo + realme",
+    "category": "cat_batteries",
+    "subCategory": "",
+    "partName": "BLP771",
+    "compatibleDevices": [
+      "Realme 6i",
+      "Realme C25Y",
+      "Realme Narzo 10"
+    ]
+  },
+  {
+    "brand": "oppo + realme",
+    "category": "cat_batteries",
+    "subCategory": "",
+    "partName": "BLP779",
+    "compatibleDevices": [
+      "Oppo A92s",
+      "Oppo A93",
+      "Oppo F17 Pro"
+    ]
+  },
+  {
+    "brand": "oppo + realme",
+    "category": "cat_batteries",
+    "subCategory": "",
+    "partName": "BLP781",
+    "compatibleDevices": [
+      "Oppo A52",
+      "Oppo A72",
+      "Oppo A92"
+    ]
+  },
+  {
+    "brand": "oppo + realme",
+    "category": "cat_batteries",
+    "subCategory": "",
+    "partName": "BLP791",
+    "compatibleDevices": [
+      "Oppo A73",
+      "Oppo Reno4"
+    ]
+  },
+  {
+    "brand": "oppo + realme",
+    "category": "cat_batteries",
+    "subCategory": "",
+    "partName": "BLP793",
+    "compatibleDevices": [
+      "Realme C12",
+      "Realme C15",
+      "Realme C25",
+      "Realme C25s",
+      "Realme Narzo 20",
+      "Realme Narzo 30A"
+    ]
+  },
+  {
+    "brand": "oppo + realme",
+    "category": "cat_batteries",
+    "subCategory": "",
+    "partName": "BLP797",
+    "compatibleDevices": [
+      "OPPO A73 5G",
+      "OPPO A72 5G"
+    ]
+  },
+  {
+    "brand": "oppo + realme",
+    "category": "cat_batteries",
+    "subCategory": "",
+    "partName": "BLP799",
+    "compatibleDevices": [
+      "Realme 7 Pro",
+      "Realme NARZO 20 PRO",
+      "Realme X7 Pro"
+    ]
+  },
+  {
+    "brand": "oppo + realme",
+    "category": "cat_batteries",
+    "subCategory": "",
+    "partName": "BLP801",
+    "compatibleDevices": [
+      "OnePlus 8T",
+      "OnePlus 9R"
+    ]
+  },
+  {
+    "brand": "oppo + realme",
+    "category": "cat_batteries",
+    "subCategory": "",
+    "partName": "BLP803",
+    "compatibleDevices": [
+      "Oppo A53",
+      "Realme 7i",
+      "Realme NARZO 30",
+      "Realme Q3i 5G",
+      "Realme V3"
     ]
   },
   {
@@ -1173,52 +1791,140 @@
     "brand": "oppo + realme",
     "category": "cat_batteries",
     "subCategory": "",
-    "partName": "BLP797",
+    "partName": "BLP809",
     "compatibleDevices": [
-      "OPPO A73 5G",
-      "OPPO A72 5G"
+      "REALME GT MASTER",
+      "GT MASTER EDITION",
+      "Realme Q2 PRO"
     ]
   },
   {
     "brand": "oppo + realme",
     "category": "cat_batteries",
     "subCategory": "",
-    "partName": "BLPA51",
+    "partName": "BLP813",
     "compatibleDevices": [
-      "Realme GT 6T",
-      "Realme GT 6",
-      "Realme GT Neo 6 SE"
+      "OnePlus Nord CE3",
+      "OnePlus Nord N100"
     ]
   },
   {
     "brand": "oppo + realme",
     "category": "cat_batteries",
     "subCategory": "",
-    "partName": "BLPA35",
+    "partName": "BLP817",
     "compatibleDevices": [
-      "Realme 12 PRO",
-      "Realme 12 PRO Plus"
+      "Oppo A15",
+      "Oppo A15s"
     ]
   },
   {
     "brand": "oppo + realme",
     "category": "cat_batteries",
     "subCategory": "",
-    "partName": "BLPA17",
+    "partName": "BLP819",
     "compatibleDevices": [
-      "Realme C65",
-      "Realme C67 4G",
-      "Realme 12 5G"
+      "Reno 5 4G",
+      "Reno 5 Lite",
+      "Reno 5Z"
     ]
   },
   {
     "brand": "oppo + realme",
     "category": "cat_batteries",
     "subCategory": "",
-    "partName": "BLP911",
+    "partName": "BLP833",
     "compatibleDevices": [
-      "Realme 9i",
-      "Realme 9 PRO"
+      "Realme V15",
+      "Realme X7"
+    ]
+  },
+  {
+    "brand": "oppo + realme",
+    "category": "cat_batteries",
+    "subCategory": "",
+    "partName": "BLP835",
+    "compatibleDevices": [
+      "Oppo A94",
+      "Oppo Reno5 Lite"
+    ]
+  },
+  {
+    "brand": "oppo + realme",
+    "category": "cat_batteries",
+    "subCategory": "",
+    "partName": "BLP837",
+    "compatibleDevices": [
+      "Realme 8 Pro",
+      "Realme 9 Pro+"
+    ]
+  },
+  {
+    "brand": "oppo + realme",
+    "category": "cat_batteries",
+    "subCategory": "",
+    "partName": "BLP841",
+    "compatibleDevices": [
+      "Realme 8",
+      "Q3",
+      "Q3i"
+    ]
+  },
+  {
+    "brand": "oppo + realme",
+    "category": "cat_batteries",
+    "subCategory": "",
+    "partName": "BLP845",
+    "compatibleDevices": [
+      "Realme 8",
+      "Realme Q3s",
+      "OnePlus Nord CE",
+      "OnePlus Nord"
+    ]
+  },
+  {
+    "brand": "oppo + realme",
+    "category": "cat_batteries",
+    "subCategory": "",
+    "partName": "BLP849",
+    "compatibleDevices": [
+      "Realme GT 5G",
+      "Realme GT Neo"
+    ]
+  },
+  {
+    "brand": "oppo + realme",
+    "category": "cat_batteries",
+    "subCategory": "",
+    "partName": "BLP851",
+    "compatibleDevices": [
+      "Oppo A54 5G",
+      "Oppo A74",
+      "Oppo A74 5G",
+      "Oppo A94 5G",
+      "Oppo A95",
+      "Oppo F19",
+      "Oppo F19s"
+    ]
+  },
+  {
+    "brand": "oppo + realme",
+    "category": "cat_batteries",
+    "subCategory": "",
+    "partName": "BLP857",
+    "compatibleDevices": [
+      "Realme GT Neo",
+      "Q3 PRO"
+    ]
+  },
+  {
+    "brand": "oppo + realme",
+    "category": "cat_batteries",
+    "subCategory": "",
+    "partName": "BLP861",
+    "compatibleDevices": [
+      "OnePlus 9RT",
+      "OnePlus Nord 2 5G"
     ]
   },
   {
@@ -1236,14 +1942,15 @@
     "brand": "oppo + realme",
     "category": "cat_batteries",
     "subCategory": "",
-    "partName": "BLP793",
+    "partName": "BLP877",
     "compatibleDevices": [
-      "Realme C12",
-      "Realme C15",
-      "Realme C25",
-      "Realme C25s",
-      "Realme Narzo 20",
-      "Realme Narzo 30A"
+      "Realme 8i",
+      "C30",
+      "C31",
+      "C33",
+      "C35 2020",
+      "V20",
+      "V30"
     ]
   },
   {
@@ -1260,11 +1967,162 @@
     "brand": "oppo + realme",
     "category": "cat_batteries",
     "subCategory": "",
-    "partName": "BLB21",
+    "partName": "BLP907",
     "compatibleDevices": [
-      "Realme C61 4G",
-      "Realme Note 60",
-      "Realme Note 60x"
+      "Oppo F21 Pro 5G",
+      "Oppo Reno7 Z 5G",
+      "Oppo F21 Pro",
+      "Oppo F21s Pro"
+    ]
+  },
+  {
+    "brand": "oppo + realme",
+    "category": "cat_batteries",
+    "subCategory": "",
+    "partName": "BLP911",
+    "compatibleDevices": [
+      "Realme 9i",
+      "Realme 9 PRO"
+    ]
+  },
+  {
+    "brand": "oppo + realme",
+    "category": "cat_batteries",
+    "subCategory": "",
+    "partName": "BLP915",
+    "compatibleDevices": [
+      "Oppo A17",
+      "Oppo A17k",
+      "Oppo A57"
+    ]
+  },
+  {
+    "brand": "oppo + realme",
+    "category": "cat_batteries",
+    "subCategory": "",
+    "partName": "BLP923",
+    "compatibleDevices": [
+      "Realme C51",
+      "Oppo A57 4G",
+      "Oppo A77",
+      "Oppo A78",
+      "Oppo A97"
+    ]
+  },
+  {
+    "brand": "oppo + realme",
+    "category": "cat_batteries",
+    "subCategory": "",
+    "partName": "BLP935",
+    "compatibleDevices": [
+      "Realme Q3s",
+      "Realme Q5i"
+    ]
+  },
+  {
+    "brand": "oppo + realme",
+    "category": "cat_batteries",
+    "subCategory": "",
+    "partName": "BLP945",
+    "compatibleDevices": [
+      "OnePlus 10T",
+      "OnePlus Ace Pro"
+    ]
+  },
+  {
+    "brand": "oppo + realme",
+    "category": "cat_batteries",
+    "subCategory": "",
+    "partName": "BLPA17",
+    "compatibleDevices": [
+      "Realme C65",
+      "Realme C67 4G",
+      "Realme 12 5G"
+    ]
+  },
+  {
+    "brand": "oppo + realme",
+    "category": "cat_batteries",
+    "subCategory": "",
+    "partName": "BLPA35",
+    "compatibleDevices": [
+      "Realme 12 PRO",
+      "Realme 12 PRO Plus"
+    ]
+  },
+  {
+    "brand": "oppo + realme",
+    "category": "cat_batteries",
+    "subCategory": "",
+    "partName": "BLPA45",
+    "compatibleDevices": [
+      "Realme GT Neo 6 SE",
+      "OnePlus Ace 3V",
+      "OnePlus Nord CE4",
+      "Oppo K12"
+    ]
+  },
+  {
+    "brand": "oppo + realme",
+    "category": "cat_batteries",
+    "subCategory": "",
+    "partName": "BLPA51",
+    "compatibleDevices": [
+      "Realme GT 6T",
+      "Realme GT 6",
+      "Realme GT Neo 6 SE"
+    ]
+  },
+  {
+    "brand": "oppo + realme",
+    "category": "cat_batteries",
+    "subCategory": "",
+    "partName": "BLPA77",
+    "compatibleDevices": [
+      "Oppo A3",
+      "Oppo A3x"
+    ]
+  },
+  {
+    "brand": "oppo + realme",
+    "category": "cat_batteries",
+    "subCategory": "",
+    "partName": "BLPA83",
+    "compatibleDevices": [
+      "Realme C61",
+      "Realme C63"
+    ]
+  },
+  {
+    "brand": "oppo + realme",
+    "category": "cat_batteries",
+    "subCategory": "",
+    "partName": "Oppo A58 (China)",
+    "compatibleDevices": [
+      "Oppo A38",
+      "Oppo A58 (China)"
+    ]
+  },
+  {
+    "brand": "oppo + realme",
+    "category": "cat_batteries",
+    "subCategory": "",
+    "partName": "Oppo A94",
+    "compatibleDevices": [
+      "Oppo A94",
+      "Oppo F19 Pro"
+    ]
+  },
+  {
+    "brand": "oppo + realme",
+    "category": "cat_batteries",
+    "subCategory": "",
+    "partName": "Oppo K12x",
+    "compatibleDevices": [
+      "Oppo A3 Pro (China)",
+      "Oppo A3x (China)",
+      "Oppo A80",
+      "Oppo K12x"
     ]
   },
   {
@@ -1282,11 +2140,53 @@
     "brand": "oppo + realme",
     "category": "cat_batteries",
     "subCategory": "",
-    "partName": "BLP809",
+    "partName": "Realme C61 (India)",
     "compatibleDevices": [
-      "REALME GT MASTER",
-      "GT MASTER EDITION",
-      "Realme Q2 PRO"
+      "Realme 10 Pro+",
+      "Realme C61 (India)",
+      "Realme C63",
+      "Realme C63 5G"
+    ]
+  },
+  {
+    "brand": "infinix + Tecno + itel",
+    "category": "cat_batteries",
+    "subCategory": "",
+    "partName": "BL-38CI",
+    "compatibleDevices": [
+      "iTel A27",
+      "iTel A49"
+    ]
+  },
+  {
+    "brand": "infinix + Tecno + itel",
+    "category": "cat_batteries",
+    "subCategory": "",
+    "partName": "BL-39LT",
+    "compatibleDevices": [
+      "CAMON 12",
+      "POP 3 Plus",
+      "CAMON 12 Air",
+      "SPARK 4",
+      "SPARK 4 Lite"
+    ]
+  },
+  {
+    "brand": "infinix + Tecno + itel",
+    "category": "cat_batteries",
+    "subCategory": "",
+    "partName": "BL-49FT",
+    "compatibleDevices": [
+      "CAMON 15",
+      "CAMON 15 Air",
+      "SPARK 5",
+      "SPARK 5 Air",
+      "SPARK 5 PRO",
+      "POP 4",
+      "POP 4 Air",
+      "SPARK 6 GO",
+      "SPARK GO 2020",
+      "itel Vision 3"
     ]
   },
   {
@@ -1320,11 +2220,46 @@
     "brand": "infinix + Tecno + itel",
     "category": "cat_batteries",
     "subCategory": "",
-    "partName": "BL-51BX",
+    "partName": "BL-49GT",
     "compatibleDevices": [
-      "NOTE 8",
-      "NOTE 8i",
-      "HOT 10"
+      "CAMON 17",
+      "CAMON 17P",
+      "CAMON 18T",
+      "CAMON 18i",
+      "CAMON 19 Neo",
+      "SPARK 8P",
+      "SPARK 9T",
+      "SPARK 9 PRO"
+    ]
+  },
+  {
+    "brand": "infinix + Tecno + itel",
+    "category": "cat_batteries",
+    "subCategory": "",
+    "partName": "BL-49GX",
+    "compatibleDevices": [
+      "Infinix Hot 11S",
+      "Infinix Hot 12 Pro",
+      "Infinix Note 10",
+      "Infinix Note 11i",
+      "Infinix Note 11S",
+      "Infinix Note 7",
+      "Infinix Zero X Neo"
+    ]
+  },
+  {
+    "brand": "infinix + Tecno + itel",
+    "category": "cat_batteries",
+    "subCategory": "",
+    "partName": "BL-49JX",
+    "compatibleDevices": [
+      "NOTE 10 PRO",
+      "NOTE 11 PRO",
+      "NOTE 11s",
+      "HOT 30",
+      "Zero 5G 2023",
+      "HOT 40 PRO",
+      "HOT 50 PRO"
     ]
   },
   {
@@ -1344,62 +2279,23 @@
     "brand": "infinix + Tecno + itel",
     "category": "cat_batteries",
     "subCategory": "",
-    "partName": "BL-58BX",
+    "partName": "BL-49LX",
     "compatibleDevices": [
-      "HOT 9 Play",
-      "HOT 10 Play",
-      "HOT 11",
-      "HOT 11 Play",
-      "HOT 10i",
-      "HOT 10s",
-      "HOT 10T",
-      "HOT 10s Play"
+      "HOT 12",
+      "HOT 20s"
     ]
   },
   {
     "brand": "infinix + Tecno + itel",
     "category": "cat_batteries",
     "subCategory": "",
-    "partName": "BL-39LT",
+    "partName": "BL-49NI",
     "compatibleDevices": [
-      "CAMON 12",
-      "POP 3 Plus",
-      "CAMON 12 Air",
-      "SPARK 4",
-      "SPARK 4 Lite"
-    ]
-  },
-  {
-    "brand": "infinix + Tecno + itel",
-    "category": "cat_batteries",
-    "subCategory": "",
-    "partName": "BL-49JX",
-    "compatibleDevices": [
-      "NOTE 10 PRO",
-      "NOTE 11 PRO",
-      "NOTE 11s",
-      "HOT 30",
-      "Zero  5G 2023",
-      "HOT 40 PRO",
-      "HOT 50 PRO"
-    ]
-  },
-  {
-    "brand": "infinix + Tecno + itel",
-    "category": "cat_batteries",
-    "subCategory": "",
-    "partName": "BL-49NX",
-    "compatibleDevices": [
-      "HOT 30i",
-      "SMART 7 HD",
-      "SMART 7",
-      "SMART 7 Plus",
-      "SMART 8 2024",
-      "SMART 8 HD",
-      "SMART 8 Plus",
-      "SMART 8 PRO",
-      "Hot 40",
-      "Hot 40i"
+      "itel 60",
+      "itel A60s",
+      "itel A70",
+      "itel S23 4G",
+      "itel Vision 5"
     ]
   },
   {
@@ -1420,18 +2316,22 @@
     "brand": "infinix + Tecno + itel",
     "category": "cat_batteries",
     "subCategory": "",
-    "partName": "BL-49FT",
+    "partName": "BL-49NX",
     "compatibleDevices": [
-      "CAMON 15",
-      "CAMON 15 Air",
-      "SPARK 5",
-      "SPARK 5 Air",
-      "SPARK 5 PRO",
-      "POP 4",
-      "POP 4 Air",
-      "SPARK 6 GO",
-      "SPARK GO 2020",
-      "itel Vision 3"
+      "HOT 30i",
+      "SMART 7 HD",
+      "SMART 7",
+      "SMART 7 Plus",
+      "SMART 8 2024",
+      "SMART 8 HD",
+      "SMART 8 Plus",
+      "SMART 8 PRO",
+      "Hot 40",
+      "Hot 40i",
+      "SMART 9",
+      "SMART 9 HD",
+      "HOT 50i",
+      "SPARK GO 1"
     ]
   },
   {
@@ -1454,50 +2354,11 @@
     "brand": "infinix + Tecno + itel",
     "category": "cat_batteries",
     "subCategory": "",
-    "partName": "BL-49LX",
+    "partName": "BL-49PX",
     "compatibleDevices": [
-      "HOT 12",
-      "HOT 20s"
-    ]
-  },
-  {
-    "brand": "infinix + Tecno + itel",
-    "category": "cat_batteries",
-    "subCategory": "",
-    "partName": "BL-49GT",
-    "compatibleDevices": [
-      "CAMON 17",
-      "CAMON 17P",
-      "CAMON 18T",
-      "CAMON 18i",
-      "CAMON 19 Neo",
-      "SPARK 8P",
-      "SPARK 9T",
-      "SPARK 9 PRO"
-    ]
-  },
-  {
-    "brand": "infinix + Tecno + itel",
-    "category": "cat_batteries",
-    "subCategory": "",
-    "partName": "BL-5ABT",
-    "compatibleDevices": [
-      "SPARK 30",
-      "SPARK 30C",
-      "SPARK GO 3"
-    ]
-  },
-  {
-    "brand": "infinix + Tecno + itel",
-    "category": "cat_batteries",
-    "subCategory": "",
-    "partName": "BL-49NI",
-    "compatibleDevices": [
-      "itel 60",
-      "itel A60s",
-      "itel A70",
-      "itel S23 4G",
-      "itel Vision 5"
+      "Zero 30 4G",
+      "ZERO 30 5G",
+      "GT 10 Pro"
     ]
   },
   {
@@ -1516,12 +2377,51 @@
     "brand": "infinix + Tecno + itel",
     "category": "cat_batteries",
     "subCategory": "",
-    "partName": "BL-49NX",
+    "partName": "BL-49TX",
     "compatibleDevices": [
-      "SMART 9",
-      "SMART 9 HD",
-      "HOT 50i",
-      "SPARK GO 1"
+      "infinix Note 30 5g",
+      "infinix Note 30i",
+      "infinix Note 30 Pro 5G"
+    ]
+  },
+  {
+    "brand": "infinix + Tecno + itel",
+    "category": "cat_batteries",
+    "subCategory": "",
+    "partName": "BL-51BX",
+    "compatibleDevices": [
+      "NOTE 8",
+      "NOTE 8i",
+      "HOT 10"
+    ]
+  },
+  {
+    "brand": "infinix + Tecno + itel",
+    "category": "cat_batteries",
+    "subCategory": "",
+    "partName": "BL-58BX",
+    "compatibleDevices": [
+      "HOT 9 Play",
+      "HOT 10 Play",
+      "HOT 11",
+      "HOT 11 Play",
+      "HOT 10i",
+      "HOT 10s",
+      "HOT 10T",
+      "HOT 10s Play",
+      "Infinix Hot 10i",
+      "Tecno Spark 7"
+    ]
+  },
+  {
+    "brand": "infinix + Tecno + itel",
+    "category": "cat_batteries",
+    "subCategory": "",
+    "partName": "BL-5ABT",
+    "compatibleDevices": [
+      "SPARK 30",
+      "SPARK 30C",
+      "SPARK GO 3"
     ]
   },
   {
@@ -1538,17 +2438,6 @@
     "brand": "infinix + Tecno + itel",
     "category": "cat_batteries",
     "subCategory": "",
-    "partName": "BL-49TX",
-    "compatibleDevices": [
-      "infinix Note 30 5g",
-      "infinix Note 30i",
-      "infinix Note 30 Pro 5G"
-    ]
-  },
-  {
-    "brand": "infinix + Tecno + itel",
-    "category": "cat_batteries",
-    "subCategory": "",
     "partName": "BL-68AT",
     "compatibleDevices": [
       "Tecno POVA 2",
@@ -1559,11 +2448,20 @@
     "brand": "infinix + Tecno + itel",
     "category": "cat_batteries",
     "subCategory": "",
-    "partName": "BL-49PX",
+    "partName": "Infinix Hot 9",
     "compatibleDevices": [
-      "Zero 30 4G",
-      "ZERO 30 5G",
-      "GT 10 Pro"
+      "Infinix Hot 9",
+      "Infinix Hot 9 Play"
+    ]
+  },
+  {
+    "brand": "infinix + Tecno + itel",
+    "category": "cat_batteries",
+    "subCategory": "",
+    "partName": "Tecno i3",
+    "compatibleDevices": [
+      "Tecno i3",
+      "Tecno i3 Pro"
     ]
   },
   {
@@ -1583,7 +2481,428 @@
       "Y20t",
       "Y20s",
       "Y20g",
-      "Y53s 4G"
+      "Y53s 4G",
+      "Vivo Y11s",
+      "Vivo Y12A",
+      "Vivo Y12s",
+      "Vivo Y20",
+      "Vivo Y20A",
+      "Vivo Y20G",
+      "Vivo Y20i",
+      "Vivo Y20s",
+      "Vivo Y30",
+      "vivo Y31 (2015)",
+      "Vivo Y31s",
+      "vivo Y50 (China)",
+      "vivo Y51s",
+      "vivo Y52s",
+      "Vivo Y76",
+      "Y51 (2020)"
+    ]
+  },
+  {
+    "brand": "vivo",
+    "category": "cat_batteries",
+    "subCategory": "",
+    "partName": "B-08",
+    "compatibleDevices": [
+      "vivo Y52s",
+      "vivo Y72 5G"
+    ]
+  },
+  {
+    "brand": "vivo",
+    "category": "cat_batteries",
+    "subCategory": "",
+    "partName": "B-F3",
+    "compatibleDevices": [
+      "vivo Y90",
+      "Vivo Y91",
+      "Vivo Y91i",
+      "Vivo Y93",
+      "Vivo Y95"
+    ]
+  },
+  {
+    "brand": "vivo",
+    "category": "cat_batteries",
+    "subCategory": "",
+    "partName": "B-G7",
+    "compatibleDevices": [
+      "Vivo Y11",
+      "Vivo Y12",
+      "Vivo Y15",
+      "Vivo U10",
+      "vivo Y3",
+      "Vivo Y17",
+      "Vivo Z1 Pro",
+      "vivo Z5x (2020)"
+    ]
+  },
+  {
+    "brand": "vivo",
+    "category": "cat_batteries",
+    "subCategory": "",
+    "partName": "B-S1",
+    "compatibleDevices": [
+      "Vivo Y21",
+      "Vivo Y21s",
+      "Vivo Y33s"
+    ]
+  },
+  {
+    "brand": "vivo",
+    "category": "cat_batteries",
+    "subCategory": "",
+    "partName": "B-S7",
+    "compatibleDevices": [
+      "Vivo Y01",
+      "Vivo Y15A",
+      "Vivo Y15s",
+      "Vivo Y16"
+    ]
+  },
+  {
+    "brand": "vivo",
+    "category": "cat_batteries",
+    "subCategory": "",
+    "partName": "Vivo T1",
+    "compatibleDevices": [
+      "Vivo iQOO Z6",
+      "Vivo T1"
+    ]
+  },
+  {
+    "brand": "vivo",
+    "category": "cat_batteries",
+    "subCategory": "",
+    "partName": "Vivo T2x",
+    "compatibleDevices": [
+      "Vivo T2x",
+      "Vivo Y56"
+    ]
+  },
+  {
+    "brand": "vivo",
+    "category": "cat_batteries",
+    "subCategory": "",
+    "partName": "Vivo V11",
+    "compatibleDevices": [
+      "Vivo V11",
+      "Vivo V11 Pro"
+    ]
+  },
+  {
+    "brand": "vivo",
+    "category": "cat_batteries",
+    "subCategory": "",
+    "partName": "Vivo V11i",
+    "compatibleDevices": [
+      "Vivo V11i",
+      "Vivo V15 Pro",
+      "vivo Y97"
+    ]
+  },
+  {
+    "brand": "vivo",
+    "category": "cat_batteries",
+    "subCategory": "",
+    "partName": "Vivo V17",
+    "compatibleDevices": [
+      "Vivo V17",
+      "Vivo V19",
+      "Vivo V19 Neo"
+    ]
+  },
+  {
+    "brand": "vivo",
+    "category": "cat_batteries",
+    "subCategory": "",
+    "partName": "Vivo V17 Neo",
+    "compatibleDevices": [
+      "Vivo S1",
+      "Vivo V17 Neo"
+    ]
+  },
+  {
+    "brand": "vivo",
+    "category": "cat_batteries",
+    "subCategory": "",
+    "partName": "Vivo V20",
+    "compatibleDevices": [
+      "Vivo S7",
+      "Vivo V20",
+      "Vivo V20 Pro"
+    ]
+  },
+  {
+    "brand": "vivo",
+    "category": "cat_batteries",
+    "subCategory": "",
+    "partName": "vivo V5 Lite (vivo 1609)",
+    "compatibleDevices": [
+      "vivo V5 Lite (vivo 1609)",
+      "Vivo Y67",
+      "Vivo Y69"
+    ]
+  },
+  {
+    "brand": "vivo",
+    "category": "cat_batteries",
+    "subCategory": "",
+    "partName": "Vivo V5 Plus",
+    "compatibleDevices": [
+      "Vivo V5 Plus",
+      "Vivo X9",
+      "Vivo X9 Plus"
+    ]
+  },
+  {
+    "brand": "vivo",
+    "category": "cat_batteries",
+    "subCategory": "",
+    "partName": "Vivo V7",
+    "compatibleDevices": [
+      "Vivo V7",
+      "Vivo Y75"
+    ]
+  },
+  {
+    "brand": "vivo",
+    "category": "cat_batteries",
+    "subCategory": "",
+    "partName": "Vivo V9",
+    "compatibleDevices": [
+      "Vivo V9",
+      "Vivo V9 Youth",
+      "Vivo Y85",
+      "Vivo Z1"
+    ]
+  },
+  {
+    "brand": "vivo",
+    "category": "cat_batteries",
+    "subCategory": "",
+    "partName": "vivo Y17s",
+    "compatibleDevices": [
+      "vivo Y17s",
+      "Vivo Y36"
+    ]
+  },
+  {
+    "brand": "vivo",
+    "category": "cat_batteries",
+    "subCategory": "",
+    "partName": "Vivo Y22",
+    "compatibleDevices": [
+      "Vivo Y22",
+      "Vivo Y22s"
+    ]
+  },
+  {
+    "brand": "vivo",
+    "category": "cat_batteries",
+    "subCategory": "",
+    "partName": "Vivo Y55",
+    "compatibleDevices": [
+      "Vivo V3",
+      "Vivo Y55",
+      "Vivo Y55s"
+    ]
+  },
+  {
+    "brand": "vivo",
+    "category": "cat_batteries",
+    "subCategory": "",
+    "partName": "Vivo Y81",
+    "compatibleDevices": [
+      "Vivo Y81",
+      "Vivo Y83"
+    ]
+  },
+  {
+    "brand": "ZTE",
+    "category": "cat_batteries",
+    "subCategory": "",
+    "partName": "E6718ZTE-B",
+    "compatibleDevices": [
+      "ZTE Blade A55",
+      "ZTE Blade A35"
+    ]
+  },
+  {
+    "brand": "ZTE",
+    "category": "cat_batteries",
+    "subCategory": "",
+    "partName": "GH6701-GH6702",
+    "compatibleDevices": [
+      "ZTE Blade A34",
+      "ZTE Blade A54",
+      "ZTE Blade A75 5G"
+    ]
+  },
+  {
+    "brand": "ZTE",
+    "category": "cat_batteries",
+    "subCategory": "",
+    "partName": "Li3839T43P8H826348",
+    "compatibleDevices": [
+      "ZTE Blade A7 (2020)",
+      "ZTE Blade A7S (2020)"
+    ]
+  },
+  {
+    "brand": "ZTE",
+    "category": "cat_batteries",
+    "subCategory": "",
+    "partName": "LI3931T44P8h806139",
+    "compatibleDevices": [
+      "ZTE Blade A5 (2020)",
+      "ZTE Blade A51 (2021)",
+      "ZTE Blade A7 (2019)",
+      "ZTE Blade V10 Vita"
+    ]
+  },
+  {
+    "brand": "ZTE",
+    "category": "cat_batteries",
+    "subCategory": "",
+    "partName": "LI3949T44P8H906450",
+    "compatibleDevices": [
+      "ZTE Blade A72",
+      "ZTE Blade A75 5G",
+      "ZTE Blade A52"
+    ]
+  },
+  {
+    "brand": "ZTE",
+    "category": "cat_batteries",
+    "subCategory": "",
+    "partName": "Li3951T44P8h956656",
+    "compatibleDevices": [
+      "ZTE Blade V40 Vita",
+      "ZTE Blade V40 Smart"
+    ]
+  },
+  {
+    "brand": "Motorola",
+    "category": "cat_batteries",
+    "subCategory": "",
+    "partName": "JK50",
+    "compatibleDevices": [
+      "Moto E40",
+      "Moto G10",
+      "Moto G20",
+      "Moto G30",
+      "Moto G50",
+      "Lenovo K12 Note"
+    ]
+  },
+  {
+    "brand": "Motorola",
+    "category": "cat_batteries",
+    "subCategory": "",
+    "partName": "Lenovo K5 Pro",
+    "compatibleDevices": [
+      "Lenovo K5 Pro",
+      "Lenovo Z6 Youth"
+    ]
+  },
+  {
+    "brand": "Motorola",
+    "category": "cat_batteries",
+    "subCategory": "",
+    "partName": "Moto G13",
+    "compatibleDevices": [
+      "Moto G13",
+      "Moto G23",
+      "Moto G73"
+    ]
+  },
+  {
+    "brand": "Nokia",
+    "category": "cat_batteries",
+    "subCategory": "",
+    "partName": "BL-29CI",
+    "compatibleDevices": [
+      "Nokia C10",
+      "Nokia C20",
+      "Nokia C21"
+    ]
+  },
+  {
+    "brand": "Nokia",
+    "category": "cat_batteries",
+    "subCategory": "",
+    "partName": "CN110",
+    "compatibleDevices": [
+      "Nokia X10",
+      "Nokia X20"
+    ]
+  },
+  {
+    "brand": "Nokia",
+    "category": "cat_batteries",
+    "subCategory": "",
+    "partName": "HE342",
+    "compatibleDevices": [
+      "Nokia 7.1",
+      "Nokia 5.1 Plus",
+      "Nokia 6.1 Plus",
+      "Nokia X6"
+    ]
+  },
+  {
+    "brand": "Nokia",
+    "category": "cat_batteries",
+    "subCategory": "",
+    "partName": "HE363",
+    "compatibleDevices": [
+      "Nokia 3.1 Plus",
+      "Nokia 7.1 Plus",
+      "Nokia 8.1",
+      "Nokia X7"
+    ]
+  },
+  {
+    "brand": "Nokia",
+    "category": "cat_batteries",
+    "subCategory": "",
+    "partName": "HQ430",
+    "compatibleDevices": [
+      "Nokia 3.4",
+      "Nokia 5.4"
+    ]
+  },
+  {
+    "brand": "Nokia",
+    "category": "cat_batteries",
+    "subCategory": "",
+    "partName": "WT240",
+    "compatibleDevices": [
+      "Nokia 2.3",
+      "Nokia 5.3",
+      "Nokia 3.2"
+    ]
+  },
+  {
+    "brand": "Nokia",
+    "category": "cat_batteries",
+    "subCategory": "",
+    "partName": "WT340",
+    "compatibleDevices": [
+      "Nokia G10",
+      "Nokia G20"
+    ]
+  },
+  {
+    "brand": "Nokia",
+    "category": "cat_batteries",
+    "subCategory": "",
+    "partName": "WT341",
+    "compatibleDevices": [
+      "Nokia G11",
+      "Nokia G21"
     ]
   }
 ]

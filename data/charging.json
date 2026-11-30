@@ -1,0 +1,1355 @@
+[
+  {
+    "brand": "SAMSUNG",
+    "category": "cat_charging",
+    "subCategory": "Sub-Boards",
+    "partName": "Sub-Boards",
+    "compatibleDevices": [
+      "Samsung A60",
+      "Samsung M40"
+    ]
+  },
+  {
+    "brand": "SAMSUNG",
+    "category": "cat_charging",
+    "subCategory": "Sub-Boards",
+    "partName": "Sub-Boards",
+    "compatibleDevices": [
+      "Samsung A80",
+      "Samsung A90 5G"
+    ]
+  },
+  {
+    "brand": "SAMSUNG",
+    "category": "cat_charging",
+    "subCategory": "Sub-Boards",
+    "partName": "Sub-Boards",
+    "compatibleDevices": [
+      "Samsung Galaxy A14 5G",
+      "Samsung Galaxy M14"
+    ]
+  },
+  {
+    "brand": "SAMSUNG",
+    "category": "cat_charging",
+    "subCategory": "Sub-Boards",
+    "partName": "Sub-Boards",
+    "compatibleDevices": [
+      "Samsung Galaxy A20",
+      "Samsung Galaxy M10",
+      "Samsung Galaxy M10s"
+    ]
+  },
+  {
+    "brand": "SAMSUNG",
+    "category": "cat_charging",
+    "subCategory": "Sub-Boards",
+    "partName": "Sub-Boards",
+    "compatibleDevices": [
+      "Samsung Galaxy F41",
+      "Samsung Galaxy M21",
+      "Samsung Galaxy M30",
+      "Samsung Galaxy M30s"
+    ]
+  },
+  {
+    "brand": "SAMSUNG",
+    "category": "cat_charging",
+    "subCategory": "Sub-Boards",
+    "partName": "Sub-Boards",
+    "compatibleDevices": [
+      "Samsung Galaxy M21",
+      "Samsung Galaxy M30s"
+    ]
+  },
+  {
+    "brand": "Xiaomi",
+    "category": "cat_charging",
+    "subCategory": "Main Flex Cables",
+    "partName": "Main Flex Cables",
+    "compatibleDevices": [
+      "Poco M4 Pro",
+      "Redmi Note 11",
+      "Xiaomi Redmi Note 11",
+      "Xiaomi Redmi Note 11S"
+    ]
+  },
+  {
+    "brand": "Xiaomi",
+    "category": "cat_charging",
+    "subCategory": "Main Flex Cables",
+    "partName": "Main Flex Cables",
+    "compatibleDevices": [
+      "Poco M5s",
+      "Redmi Note 10",
+      "Redmi Note 10S"
+    ]
+  },
+  {
+    "brand": "Xiaomi",
+    "category": "cat_charging",
+    "subCategory": "Main Flex Cables",
+    "partName": "Main Flex Cables",
+    "compatibleDevices": [
+      "Xiaomi 11T Pro",
+      "Xiaomi 11T"
+    ]
+  },
+  {
+    "brand": "Xiaomi",
+    "category": "cat_charging",
+    "subCategory": "Main Flex Cables",
+    "partName": "Main Flex Cables",
+    "compatibleDevices": [
+      "Xiaomi Mi 6X",
+      "Mi A2"
+    ]
+  },
+  {
+    "brand": "Xiaomi",
+    "category": "cat_charging",
+    "subCategory": "Main Flex Cables",
+    "partName": "Main Flex Cables",
+    "compatibleDevices": [
+      "Xiaomi Mi 9T",
+      "Xiaomi Mi 9T Pro",
+      "Redmi K20",
+      "Redmi K20 Pro"
+    ]
+  },
+  {
+    "brand": "Xiaomi",
+    "category": "cat_charging",
+    "subCategory": "Sub-Boards",
+    "partName": "Sub-Boards",
+    "compatibleDevices": [
+      "Poco C3",
+      "Redmi 10A",
+      "Redmi 9A",
+      "Xiaomi Redmi 9AT",
+      "Redmi 9C"
+    ]
+  },
+  {
+    "brand": "Xiaomi",
+    "category": "cat_charging",
+    "subCategory": "Sub-Boards",
+    "partName": "Sub-Boards",
+    "compatibleDevices": [
+      "Poco C40",
+      "Redmi 10C"
+    ]
+  },
+  {
+    "brand": "Xiaomi",
+    "category": "cat_charging",
+    "subCategory": "Sub-Boards",
+    "partName": "Sub-Boards",
+    "compatibleDevices": [
+      "Poco C50",
+      "Redmi A1",
+      "Redmi A2"
+    ]
+  },
+  {
+    "brand": "Xiaomi",
+    "category": "cat_charging",
+    "subCategory": "Sub-Boards",
+    "partName": "Sub-Boards",
+    "compatibleDevices": [
+      "Poco C55",
+      "Xiaomi Redmi 11A",
+      "Redmi 12C"
+    ]
+  },
+  {
+    "brand": "Xiaomi",
+    "category": "cat_charging",
+    "subCategory": "Sub-Boards",
+    "partName": "Sub-Boards",
+    "compatibleDevices": [
+      "Poco C61",
+      "Redmi A3"
+    ]
+  },
+  {
+    "brand": "Xiaomi",
+    "category": "cat_charging",
+    "subCategory": "Sub-Boards",
+    "partName": "Sub-Boards",
+    "compatibleDevices": [
+      "Poco F2 Pro",
+      "Redmi K30 Pro"
+    ]
+  },
+  {
+    "brand": "Xiaomi",
+    "category": "cat_charging",
+    "subCategory": "Sub-Boards",
+    "partName": "Sub-Boards",
+    "compatibleDevices": [
+      "Poco M4 5G",
+      "Poco M5",
+      "Redmi 10 5G",
+      "Redmi Note 11E"
+    ]
+  },
+  {
+    "brand": "Xiaomi",
+    "category": "cat_charging",
+    "subCategory": "Sub-Boards",
+    "partName": "Sub-Boards",
+    "compatibleDevices": [
+      "Poco M4 Pro",
+      "Redmi Note 11",
+      "Redmi Note 11S"
+    ]
+  },
+  {
+    "brand": "Xiaomi",
+    "category": "cat_charging",
+    "subCategory": "Sub-Boards",
+    "partName": "Sub-Boards",
+    "compatibleDevices": [
+      "Poco M4 Pro",
+      "Redmi Note 11",
+      "Xiaomi Redmi Note 11",
+      "Xiaomi Redmi Note 11S",
+      "Redmi Note 12S"
+    ]
+  },
+  {
+    "brand": "Xiaomi",
+    "category": "cat_charging",
+    "subCategory": "Sub-Boards",
+    "partName": "Sub-Boards",
+    "compatibleDevices": [
+      "Poco M5s",
+      "Redmi Note 10",
+      "Redmi Note 10S"
+    ]
+  },
+  {
+    "brand": "Xiaomi",
+    "category": "cat_charging",
+    "subCategory": "Sub-Boards",
+    "partName": "Sub-Boards",
+    "compatibleDevices": [
+      "Poco M6",
+      "Xiaomi Redmi 13C"
+    ]
+  },
+  {
+    "brand": "Xiaomi",
+    "category": "cat_charging",
+    "subCategory": "Sub-Boards",
+    "partName": "Sub-Boards",
+    "compatibleDevices": [
+      "Poco M6 Pro",
+      "Xiaomi Redmi 13 5G"
+    ]
+  },
+  {
+    "brand": "Xiaomi",
+    "category": "cat_charging",
+    "subCategory": "Sub-Boards",
+    "partName": "Sub-Boards",
+    "compatibleDevices": [
+      "Poco M7 Pro 5G",
+      "Xiaomi Redmi Note 14 5G"
+    ]
+  },
+  {
+    "brand": "Xiaomi",
+    "category": "cat_charging",
+    "subCategory": "Sub-Boards",
+    "partName": "Sub-Boards",
+    "compatibleDevices": [
+      "Poco X3",
+      "Poco X3 Pro"
+    ]
+  },
+  {
+    "brand": "Xiaomi",
+    "category": "cat_charging",
+    "subCategory": "Sub-Boards",
+    "partName": "Sub-Boards",
+    "compatibleDevices": [
+      "Poco X6",
+      "Redmi Note 13 Pro 5G"
+    ]
+  },
+  {
+    "brand": "Xiaomi",
+    "category": "cat_charging",
+    "subCategory": "Sub-Boards",
+    "partName": "Sub-Boards",
+    "compatibleDevices": [
+      "Redmi Note 12 Pro",
+      "Redmi Note 11 Pro"
+    ]
+  },
+  {
+    "brand": "Xiaomi",
+    "category": "cat_charging",
+    "subCategory": "Sub-Boards",
+    "partName": "Sub-Boards",
+    "compatibleDevices": [
+      "Xiaomi 11T",
+      "Xiaomi 11T Pro"
+    ]
+  },
+  {
+    "brand": "Xiaomi",
+    "category": "cat_charging",
+    "subCategory": "Sub-Boards",
+    "partName": "Sub-Boards",
+    "compatibleDevices": [
+      "Xiaomi 12",
+      "Xiaomi 12X"
+    ]
+  },
+  {
+    "brand": "Xiaomi",
+    "category": "cat_charging",
+    "subCategory": "Sub-Boards",
+    "partName": "Sub-Boards",
+    "compatibleDevices": [
+      "Xiaomi 12T",
+      "Xiaomi 12T Pro"
+    ]
+  },
+  {
+    "brand": "Xiaomi",
+    "category": "cat_charging",
+    "subCategory": "Sub-Boards",
+    "partName": "Sub-Boards",
+    "compatibleDevices": [
+      "Xiaomi 13T Pro",
+      "Xiaomi 13T"
+    ]
+  },
+  {
+    "brand": "Xiaomi",
+    "category": "cat_charging",
+    "subCategory": "Sub-Boards",
+    "partName": "Sub-Boards",
+    "compatibleDevices": [
+      "Xiaomi Mi 10T",
+      "Xiaomi Mi 10T Pro"
+    ]
+  },
+  {
+    "brand": "Xiaomi",
+    "category": "cat_charging",
+    "subCategory": "Sub-Boards",
+    "partName": "Sub-Boards",
+    "compatibleDevices": [
+      "Xiaomi Mi 6X",
+      "Mi A2"
+    ]
+  },
+  {
+    "brand": "Xiaomi",
+    "category": "cat_charging",
+    "subCategory": "Sub-Boards",
+    "partName": "Sub-Boards",
+    "compatibleDevices": [
+      "Xiaomi Mi 9T",
+      "Xiaomi Mi 9T Pro",
+      "Redmi K20",
+      "Redmi K20 Pro"
+    ]
+  },
+  {
+    "brand": "Xiaomi",
+    "category": "cat_charging",
+    "subCategory": "Sub-Boards",
+    "partName": "Sub-Boards",
+    "compatibleDevices": [
+      "Xiaomi Mi A2 Lite (Redmi 6 Pro)",
+      "Redmi 6 Pro"
+    ]
+  },
+  {
+    "brand": "Xiaomi",
+    "category": "cat_charging",
+    "subCategory": "Sub-Boards",
+    "partName": "Sub-Boards",
+    "compatibleDevices": [
+      "Xiaomi Poco C75",
+      "Redmi 14C",
+      "Xiaomi Redmi A4",
+      "Redmi A4"
+    ]
+  },
+  {
+    "brand": "Xiaomi",
+    "category": "cat_charging",
+    "subCategory": "Sub-Boards",
+    "partName": "Sub-Boards",
+    "compatibleDevices": [
+      "Xiaomi Poco X3",
+      "Xiaomi Poco X3 Pro"
+    ]
+  },
+  {
+    "brand": "Xiaomi",
+    "category": "cat_charging",
+    "subCategory": "Sub-Boards",
+    "partName": "Sub-Boards",
+    "compatibleDevices": [
+      "Xiaomi Poco X4 Pro 5G",
+      "Poco X4 Pro 5G",
+      "Xiaomi Redmi Note 11 Pro 5G",
+      "Redmi Note 12 Pro"
+    ]
+  },
+  {
+    "brand": "Huawei + Honor",
+    "category": "cat_charging",
+    "subCategory": "Main Flex Cables",
+    "partName": "Main Flex Cables",
+    "compatibleDevices": [
+      "Huawei Mate 20 lite",
+      "Huawei Nova 3i",
+      "Huawei P Smart+ 2019"
+    ]
+  },
+  {
+    "brand": "Huawei + Honor",
+    "category": "cat_charging",
+    "subCategory": "Sub-Boards",
+    "partName": "Sub-Boards",
+    "compatibleDevices": [
+      "Honor 7A",
+      "Honor 7C"
+    ]
+  },
+  {
+    "brand": "Huawei + Honor",
+    "category": "cat_charging",
+    "subCategory": "Sub-Boards",
+    "partName": "Sub-Boards",
+    "compatibleDevices": [
+      "Honor View 10",
+      "Huawei Nova 2s"
+    ]
+  },
+  {
+    "brand": "Huawei + Honor",
+    "category": "cat_charging",
+    "subCategory": "Sub-Boards",
+    "partName": "Sub-Boards",
+    "compatibleDevices": [
+      "Huawei Enjoy 5",
+      "Huawei Y6 Pro"
+    ]
+  },
+  {
+    "brand": "Huawei + Honor",
+    "category": "cat_charging",
+    "subCategory": "Sub-Boards",
+    "partName": "Sub-Boards",
+    "compatibleDevices": [
+      "Huawei Nova 3i",
+      "Huawei P Smart+ 2019"
+    ]
+  },
+  {
+    "brand": "Huawei + Honor",
+    "category": "cat_charging",
+    "subCategory": "Sub-Boards",
+    "partName": "Sub-Boards",
+    "compatibleDevices": [
+      "Huawei P30 lite",
+      "Huawei P30 lite New Edition"
+    ]
+  },
+  {
+    "brand": "Huawei + Honor",
+    "category": "cat_charging",
+    "subCategory": "Sub-Boards",
+    "partName": "Sub-Boards",
+    "compatibleDevices": [
+      "Huawei P9 lite mini",
+      "Huawei Y6 Pro"
+    ]
+  },
+  {
+    "brand": "Huawei + Honor",
+    "category": "cat_charging",
+    "subCategory": "Sub-Boards",
+    "partName": "Sub-Boards",
+    "compatibleDevices": [
+      "Huawei Y5 2018",
+      "Huawei Y5 Prime 2018"
+    ]
+  },
+  {
+    "brand": "Huawei + Honor",
+    "category": "cat_charging",
+    "subCategory": "Sub-Boards",
+    "partName": "Sub-Boards",
+    "compatibleDevices": [
+      "Huawei Y6 (2018)",
+      "Huawei Y6 Prime (2018)"
+    ]
+  },
+  {
+    "brand": "Realme + OPPO",
+    "category": "cat_charging",
+    "subCategory": "Main Flex Cables",
+    "partName": "Main Flex Cables",
+    "compatibleDevices": [
+      "Realme C53 NFC",
+      "Realme C51"
+    ]
+  },
+  {
+    "brand": "Realme + OPPO",
+    "category": "cat_charging",
+    "subCategory": "Sub-Boards",
+    "partName": "Sub-Boards",
+    "compatibleDevices": [
+      "OnePlus 3",
+      "OnePlus 3T"
+    ]
+  },
+  {
+    "brand": "Realme + OPPO",
+    "category": "cat_charging",
+    "subCategory": "Sub-Boards",
+    "partName": "Sub-Boards",
+    "compatibleDevices": [
+      "OnePlus 7 Pro",
+      "OnePlus 7 Pro 5G",
+      "OnePlus 7T Pro"
+    ]
+  },
+  {
+    "brand": "Realme + OPPO",
+    "category": "cat_charging",
+    "subCategory": "Sub-Boards",
+    "partName": "Sub-Boards",
+    "compatibleDevices": [
+      "OnePlus Nord N20 SE",
+      "Oppo A57",
+      "Oppo A57e",
+      "Oppo A77 4G",
+      "Oppo A77S"
+    ]
+  },
+  {
+    "brand": "Realme + OPPO",
+    "category": "cat_charging",
+    "subCategory": "Sub-Boards",
+    "partName": "Sub-Boards",
+    "compatibleDevices": [
+      "OnePlus Nord N300",
+      "Oppo A56s",
+      "Oppo A57 5G",
+      "Oppo A77"
+    ]
+  },
+  {
+    "brand": "Realme + OPPO",
+    "category": "cat_charging",
+    "subCategory": "Sub-Boards",
+    "partName": "Sub-Boards",
+    "compatibleDevices": [
+      "Oppo A15",
+      "Oppo A15s"
+    ]
+  },
+  {
+    "brand": "Realme + OPPO",
+    "category": "cat_charging",
+    "subCategory": "Sub-Boards",
+    "partName": "Sub-Boards",
+    "compatibleDevices": [
+      "Oppo A15",
+      "Oppo A15s",
+      "Oppo A16k"
+    ]
+  },
+  {
+    "brand": "Realme + OPPO",
+    "category": "cat_charging",
+    "subCategory": "Sub-Boards",
+    "partName": "Sub-Boards",
+    "compatibleDevices": [
+      "Oppo A16",
+      "Oppo A16s",
+      "Oppo A54",
+      "Oppo A54s"
+    ]
+  },
+  {
+    "brand": "Realme + OPPO",
+    "category": "cat_charging",
+    "subCategory": "Sub-Boards",
+    "partName": "Sub-Boards",
+    "compatibleDevices": [
+      "Oppo A18",
+      "Oppo A38",
+      "Oppo A58 (China)"
+    ]
+  },
+  {
+    "brand": "Realme + OPPO",
+    "category": "cat_charging",
+    "subCategory": "Sub-Boards",
+    "partName": "Sub-Boards",
+    "compatibleDevices": [
+      "Oppo A1k",
+      "Realme C2"
+    ]
+  },
+  {
+    "brand": "Realme + OPPO",
+    "category": "cat_charging",
+    "subCategory": "Sub-Boards",
+    "partName": "Sub-Boards",
+    "compatibleDevices": [
+      "Oppo A3",
+      "Oppo A60"
+    ]
+  },
+  {
+    "brand": "Realme + OPPO",
+    "category": "cat_charging",
+    "subCategory": "Sub-Boards",
+    "partName": "Sub-Boards",
+    "compatibleDevices": [
+      "Oppo A31",
+      "Oppo A8"
+    ]
+  },
+  {
+    "brand": "Realme + OPPO",
+    "category": "cat_charging",
+    "subCategory": "Sub-Boards",
+    "partName": "Sub-Boards",
+    "compatibleDevices": [
+      "Oppo A33",
+      "Oppo A53"
+    ]
+  },
+  {
+    "brand": "Realme + OPPO",
+    "category": "cat_charging",
+    "subCategory": "Sub-Boards",
+    "partName": "Sub-Boards",
+    "compatibleDevices": [
+      "Oppo A5",
+      "Oppo A9 2020"
+    ]
+  },
+  {
+    "brand": "Realme + OPPO",
+    "category": "cat_charging",
+    "subCategory": "Sub-Boards",
+    "partName": "Sub-Boards",
+    "compatibleDevices": [
+      "Oppo A5 (2020)",
+      "Oppo A9 2020"
+    ]
+  },
+  {
+    "brand": "Realme + OPPO",
+    "category": "cat_charging",
+    "subCategory": "Sub-Boards",
+    "partName": "Sub-Boards",
+    "compatibleDevices": [
+      "Oppo A52",
+      "Oppo A72",
+      "Oppo A92"
+    ]
+  },
+  {
+    "brand": "Realme + OPPO",
+    "category": "cat_charging",
+    "subCategory": "Sub-Boards",
+    "partName": "Sub-Boards",
+    "compatibleDevices": [
+      "Oppo A53",
+      "Oppo A72 5G"
+    ]
+  },
+  {
+    "brand": "Realme + OPPO",
+    "category": "cat_charging",
+    "subCategory": "Sub-Boards",
+    "partName": "Sub-Boards",
+    "compatibleDevices": [
+      "Oppo A54",
+      "Oppo A55"
+    ]
+  },
+  {
+    "brand": "Realme + OPPO",
+    "category": "cat_charging",
+    "subCategory": "Sub-Boards",
+    "partName": "Sub-Boards",
+    "compatibleDevices": [
+      "Oppo A57",
+      "Oppo A77"
+    ]
+  },
+  {
+    "brand": "Realme + OPPO",
+    "category": "cat_charging",
+    "subCategory": "Sub-Boards",
+    "partName": "Sub-Boards",
+    "compatibleDevices": [
+      "Oppo A74",
+      "Oppo A93",
+      "Oppo A93s 5G",
+      "Oppo A94",
+      "Oppo A54",
+      "Oppo A56"
+    ]
+  },
+  {
+    "brand": "Realme + OPPO",
+    "category": "cat_charging",
+    "subCategory": "Sub-Boards",
+    "partName": "Sub-Boards",
+    "compatibleDevices": [
+      "Oppo A74 5G",
+      "Oppo A93 5G",
+      "Oppo A94 5G",
+      "Oppo A95 5G",
+      "Oppo F19 Pro"
+    ]
+  },
+  {
+    "brand": "Realme + OPPO",
+    "category": "cat_charging",
+    "subCategory": "Sub-Boards",
+    "partName": "Sub-Boards",
+    "compatibleDevices": [
+      "Oppo A76",
+      "Oppo A96 (China)",
+      "Realme 9i"
+    ]
+  },
+  {
+    "brand": "Realme + OPPO",
+    "category": "cat_charging",
+    "subCategory": "Sub-Boards",
+    "partName": "Sub-Boards",
+    "compatibleDevices": [
+      "Oppo A93",
+      "Oppo A94",
+      "Oppo Reno4 Lite"
+    ]
+  },
+  {
+    "brand": "Realme + OPPO",
+    "category": "cat_charging",
+    "subCategory": "Sub-Boards",
+    "partName": "Sub-Boards",
+    "compatibleDevices": [
+      "Realme 11 5G",
+      "Realme 11x",
+      "Realme C67 5G"
+    ]
+  },
+  {
+    "brand": "Realme + OPPO",
+    "category": "cat_charging",
+    "subCategory": "Sub-Boards",
+    "partName": "Sub-Boards",
+    "compatibleDevices": [
+      "Realme 3",
+      "Realme 3i"
+    ]
+  },
+  {
+    "brand": "Realme + OPPO",
+    "category": "cat_charging",
+    "subCategory": "Sub-Boards",
+    "partName": "Sub-Boards",
+    "compatibleDevices": [
+      "Realme 5",
+      "Realme 5i",
+      "Realme C3"
+    ]
+  },
+  {
+    "brand": "Realme + OPPO",
+    "category": "cat_charging",
+    "subCategory": "Sub-Boards",
+    "partName": "Sub-Boards",
+    "compatibleDevices": [
+      "Realme 5",
+      "Realme 5i",
+      "Realme 5s",
+      "Realme C3"
+    ]
+  },
+  {
+    "brand": "Realme + OPPO",
+    "category": "cat_charging",
+    "subCategory": "Sub-Boards",
+    "partName": "Sub-Boards",
+    "compatibleDevices": [
+      "Realme 7i",
+      "Realme C17"
+    ]
+  },
+  {
+    "brand": "Realme + OPPO",
+    "category": "cat_charging",
+    "subCategory": "Sub-Boards",
+    "partName": "Sub-Boards",
+    "compatibleDevices": [
+      "Realme 8",
+      "Realme 8 Pro"
+    ]
+  },
+  {
+    "brand": "Realme + OPPO",
+    "category": "cat_charging",
+    "subCategory": "Sub-Boards",
+    "partName": "Sub-Boards",
+    "compatibleDevices": [
+      "Realme 8 5G",
+      "Realme 8s 5G"
+    ]
+  },
+  {
+    "brand": "Realme + OPPO",
+    "category": "cat_charging",
+    "subCategory": "Sub-Boards",
+    "partName": "Sub-Boards",
+    "compatibleDevices": [
+      "Realme 8 5G",
+      "Realme NARZO 30"
+    ]
+  },
+  {
+    "brand": "Realme + OPPO",
+    "category": "cat_charging",
+    "subCategory": "Sub-Boards",
+    "partName": "Sub-Boards",
+    "compatibleDevices": [
+      "Realme 8i",
+      "Realme C35"
+    ]
+  },
+  {
+    "brand": "Realme + OPPO",
+    "category": "cat_charging",
+    "subCategory": "Sub-Boards",
+    "partName": "Sub-Boards",
+    "compatibleDevices": [
+      "Realme 9i 5G",
+      "Realme C35",
+      "Realme Narzo 50A"
+    ]
+  },
+  {
+    "brand": "Realme + OPPO",
+    "category": "cat_charging",
+    "subCategory": "Sub-Boards",
+    "partName": "Sub-Boards",
+    "compatibleDevices": [
+      "Realme C11",
+      "Realme C12",
+      "Realme C15"
+    ]
+  },
+  {
+    "brand": "Realme + OPPO",
+    "category": "cat_charging",
+    "subCategory": "Sub-Boards",
+    "partName": "Sub-Boards",
+    "compatibleDevices": [
+      "Realme C11",
+      "Realme C20",
+      "Realme C21"
+    ]
+  },
+  {
+    "brand": "Realme + OPPO",
+    "category": "cat_charging",
+    "subCategory": "Sub-Boards",
+    "partName": "Sub-Boards",
+    "compatibleDevices": [
+      "Realme C20",
+      "Realme C21"
+    ]
+  },
+  {
+    "brand": "Realme + OPPO",
+    "category": "cat_charging",
+    "subCategory": "Sub-Boards",
+    "partName": "Sub-Boards",
+    "compatibleDevices": [
+      "Realme C25",
+      "Realme C25s"
+    ]
+  },
+  {
+    "brand": "Realme + OPPO",
+    "category": "cat_charging",
+    "subCategory": "Sub-Boards",
+    "partName": "Sub-Boards",
+    "compatibleDevices": [
+      "Realme C25",
+      "Realme C25s",
+      "Realme Narzo 30A",
+      "Realme Narzo 50A"
+    ]
+  },
+  {
+    "brand": "Realme + OPPO",
+    "category": "cat_charging",
+    "subCategory": "Sub-Boards",
+    "partName": "Sub-Boards",
+    "compatibleDevices": [
+      "Realme C30",
+      "Realme C30s",
+      "Realme C33"
+    ]
+  },
+  {
+    "brand": "Realme + OPPO",
+    "category": "cat_charging",
+    "subCategory": "Sub-Boards",
+    "partName": "Sub-Boards",
+    "compatibleDevices": [
+      "Realme C35",
+      "Realme Narzo 50A"
+    ]
+  },
+  {
+    "brand": "Realme + OPPO",
+    "category": "cat_charging",
+    "subCategory": "Sub-Boards",
+    "partName": "Sub-Boards",
+    "compatibleDevices": [
+      "Realme C51",
+      "Realme C53",
+      "Realme Note 50"
+    ]
+  },
+  {
+    "brand": "Realme + OPPO",
+    "category": "cat_charging",
+    "subCategory": "Sub-Boards",
+    "partName": "Sub-Boards",
+    "compatibleDevices": [
+      "Realme C53",
+      "Realme Narzo N53"
+    ]
+  },
+  {
+    "brand": "infinix + Tecno + itel",
+    "category": "cat_charging",
+    "subCategory": "Main Flex Cables",
+    "partName": "Main Flex Cables",
+    "compatibleDevices": [
+      "Poco X5",
+      "Infinix Note 12 5G"
+    ]
+  },
+  {
+    "brand": "infinix + Tecno + itel",
+    "category": "cat_charging",
+    "subCategory": "Sub-Boards",
+    "partName": "Sub-Boards",
+    "compatibleDevices": [
+      "Infinix Hot 10",
+      "Infinix Note 8i"
+    ]
+  },
+  {
+    "brand": "infinix + Tecno + itel",
+    "category": "cat_charging",
+    "subCategory": "Sub-Boards",
+    "partName": "Sub-Boards",
+    "compatibleDevices": [
+      "Infinix Hot 10 Play",
+      "Infinix Hot 11 Play"
+    ]
+  },
+  {
+    "brand": "infinix + Tecno + itel",
+    "category": "cat_charging",
+    "subCategory": "Sub-Boards",
+    "partName": "Sub-Boards",
+    "compatibleDevices": [
+      "Infinix Note 11",
+      "Infinix Note 12"
+    ]
+  },
+  {
+    "brand": "infinix + Tecno + itel",
+    "category": "cat_charging",
+    "subCategory": "Sub-Boards",
+    "partName": "Sub-Boards",
+    "compatibleDevices": [
+      "Infinix Note 40",
+      "Infinix Note 40 Pro+"
+    ]
+  },
+  {
+    "brand": "infinix + Tecno + itel",
+    "category": "cat_charging",
+    "subCategory": "Sub-Boards",
+    "partName": "Sub-Boards",
+    "compatibleDevices": [
+      "Infinix Smart 4",
+      "Infinix Smart 4c"
+    ]
+  },
+  {
+    "brand": "infinix + Tecno + itel",
+    "category": "cat_charging",
+    "subCategory": "Sub-Boards",
+    "partName": "Sub-Boards",
+    "compatibleDevices": [
+      "Tecno Camon 15",
+      "Tecno Camon 15 Air"
+    ]
+  },
+  {
+    "brand": "infinix + Tecno + itel",
+    "category": "cat_charging",
+    "subCategory": "Sub-Boards",
+    "partName": "Sub-Boards",
+    "compatibleDevices": [
+      "Tecno Camon 16",
+      "Tecno Camon 16 Pro",
+      "Tecno Camon 16 S"
+    ]
+  },
+  {
+    "brand": "infinix + Tecno + itel",
+    "category": "cat_charging",
+    "subCategory": "Sub-Boards",
+    "partName": "Sub-Boards",
+    "compatibleDevices": [
+      "Tecno Camon 30",
+      "Tecno Pova 6"
+    ]
+  },
+  {
+    "brand": "infinix + Tecno + itel",
+    "category": "cat_charging",
+    "subCategory": "Sub-Boards",
+    "partName": "Sub-Boards",
+    "compatibleDevices": [
+      "Tecno Pop 5 LTE",
+      "Tecno Spark 8C",
+      "Tecno Spark 9",
+      "Tecno Spark 9T",
+      "Tecno Spark Go 2022",
+      "Infinix Smart 6"
+    ]
+  },
+  {
+    "brand": "infinix + Tecno + itel",
+    "category": "cat_charging",
+    "subCategory": "Sub-Boards",
+    "partName": "Sub-Boards",
+    "compatibleDevices": [
+      "Tecno Pop 9 4G",
+      "Tecno Spark Go 1",
+      "Tecno Spark Go 1S"
+    ]
+  },
+  {
+    "brand": "infinix + Tecno + itel",
+    "category": "cat_charging",
+    "subCategory": "Sub-Boards",
+    "partName": "Sub-Boards",
+    "compatibleDevices": [
+      "Tecno Pova 4",
+      "Tecno Pova Neo 2"
+    ]
+  },
+  {
+    "brand": "infinix + Tecno + itel",
+    "category": "cat_charging",
+    "subCategory": "Sub-Boards",
+    "partName": "Sub-Boards",
+    "compatibleDevices": [
+      "Tecno Spark 30 Pro",
+      "Infinix Hot 50 Pro 4G"
+    ]
+  },
+  {
+    "brand": "infinix + Tecno + itel",
+    "category": "cat_charging",
+    "subCategory": "Sub-Boards",
+    "partName": "Sub-Boards",
+    "compatibleDevices": [
+      "Tecno Spark 7",
+      "Tecno Spark 7T",
+      "Tecno Spark 8"
+    ]
+  },
+  {
+    "brand": "vivo",
+    "category": "cat_charging",
+    "subCategory": "Sub-Boards",
+    "partName": "Sub-Boards",
+    "compatibleDevices": [
+      "Vivo T1",
+      "Vivo Y75"
+    ]
+  },
+  {
+    "brand": "vivo",
+    "category": "cat_charging",
+    "subCategory": "Sub-Boards",
+    "partName": "Sub-Boards",
+    "compatibleDevices": [
+      "Vivo U20",
+      "Vivo Y19"
+    ]
+  },
+  {
+    "brand": "vivo",
+    "category": "cat_charging",
+    "subCategory": "Sub-Boards",
+    "partName": "Sub-Boards",
+    "compatibleDevices": [
+      "Vivo U3",
+      "Vivo Y19"
+    ]
+  },
+  {
+    "brand": "vivo",
+    "category": "cat_charging",
+    "subCategory": "Sub-Boards",
+    "partName": "Sub-Boards",
+    "compatibleDevices": [
+      "Vivo V9",
+      "Vivo V9 Youth",
+      "Vivo Y89",
+      "Vivo Z1",
+      "Vivo Z3x"
+    ]
+  },
+  {
+    "brand": "vivo",
+    "category": "cat_charging",
+    "subCategory": "Sub-Boards",
+    "partName": "Sub-Boards",
+    "compatibleDevices": [
+      "Vivo Y01",
+      "Vivo Y15s",
+      "Vivo Y16"
+    ]
+  },
+  {
+    "brand": "vivo",
+    "category": "cat_charging",
+    "subCategory": "Sub-Boards",
+    "partName": "Sub-Boards",
+    "compatibleDevices": [
+      "Vivo Y03",
+      "vivo Y18 (India)"
+    ]
+  },
+  {
+    "brand": "vivo",
+    "category": "cat_charging",
+    "subCategory": "Sub-Boards",
+    "partName": "Sub-Boards",
+    "compatibleDevices": [
+      "Vivo Y11",
+      "Vivo Y12",
+      "Vivo Y15"
+    ]
+  },
+  {
+    "brand": "vivo",
+    "category": "cat_charging",
+    "subCategory": "Sub-Boards",
+    "partName": "Sub-Boards",
+    "compatibleDevices": [
+      "Vivo Y11",
+      "Vivo Y12",
+      "Vivo Y15",
+      "Vivo Y17"
+    ]
+  },
+  {
+    "brand": "vivo",
+    "category": "cat_charging",
+    "subCategory": "Sub-Boards",
+    "partName": "Sub-Boards",
+    "compatibleDevices": [
+      "Vivo Y12s",
+      "Vivo Y20",
+      "Vivo Y20A",
+      "Vivo Y20G"
+    ]
+  },
+  {
+    "brand": "vivo",
+    "category": "cat_charging",
+    "subCategory": "Sub-Boards",
+    "partName": "Sub-Boards",
+    "compatibleDevices": [
+      "Vivo Y21",
+      "vivo Y32"
+    ]
+  },
+  {
+    "brand": "vivo",
+    "category": "cat_charging",
+    "subCategory": "Sub-Boards",
+    "partName": "Sub-Boards",
+    "compatibleDevices": [
+      "Vivo Y21",
+      "Vivo Y21A",
+      "Vivo Y21e",
+      "Vivo Y21G",
+      "Vivo Y33s"
+    ]
+  },
+  {
+    "brand": "vivo",
+    "category": "cat_charging",
+    "subCategory": "Sub-Boards",
+    "partName": "Sub-Boards",
+    "compatibleDevices": [
+      "Vivo Y22",
+      "Vivo Y35"
+    ]
+  },
+  {
+    "brand": "vivo",
+    "category": "cat_charging",
+    "subCategory": "Sub-Boards",
+    "partName": "Sub-Boards",
+    "compatibleDevices": [
+      "Vivo Y27",
+      "vivo Y27s",
+      "Vivo Y36",
+      "Vivo Y78+"
+    ]
+  },
+  {
+    "brand": "vivo",
+    "category": "cat_charging",
+    "subCategory": "Sub-Boards",
+    "partName": "Sub-Boards",
+    "compatibleDevices": [
+      "Vivo Y31",
+      "vivo Y51s"
+    ]
+  },
+  {
+    "brand": "vivo",
+    "category": "cat_charging",
+    "subCategory": "Sub-Boards",
+    "partName": "Sub-Boards",
+    "compatibleDevices": [
+      "vivo Y31 (2015)",
+      "Y51 (2020)"
+    ]
+  },
+  {
+    "brand": "vivo",
+    "category": "cat_charging",
+    "subCategory": "Sub-Boards",
+    "partName": "Sub-Boards",
+    "compatibleDevices": [
+      "Vivo Y53s",
+      "vivo Y72 5G"
+    ]
+  },
+  {
+    "brand": "vivo",
+    "category": "cat_charging",
+    "subCategory": "Sub-Boards",
+    "partName": "Sub-Boards",
+    "compatibleDevices": [
+      "Vivo Y81",
+      "Vivo Y83"
+    ]
+  },
+  {
+    "brand": "vivo",
+    "category": "cat_charging",
+    "subCategory": "Sub-Boards",
+    "partName": "Sub-Boards",
+    "compatibleDevices": [
+      "vivo Y90",
+      "Vivo Y91",
+      "Vivo Y91i",
+      "Vivo Y93",
+      "Vivo Y95"
+    ]
+  },
+  {
+    "brand": "Motorola",
+    "category": "cat_charging",
+    "subCategory": "Sub-Boards",
+    "partName": "Sub-Boards",
+    "compatibleDevices": [
+      "Moto E14",
+      "Moto G04"
+    ]
+  },
+  {
+    "brand": "Motorola",
+    "category": "cat_charging",
+    "subCategory": "Sub-Boards",
+    "partName": "Sub-Boards",
+    "compatibleDevices": [
+      "Moto G10",
+      "Moto G20",
+      "Moto G30"
+    ]
+  },
+  {
+    "brand": "Motorola",
+    "category": "cat_charging",
+    "subCategory": "Sub-Boards",
+    "partName": "Sub-Boards",
+    "compatibleDevices": [
+      "Moto G24 Power",
+      "Moto G24"
+    ]
+  },
+  {
+    "brand": "Motorola",
+    "category": "cat_charging",
+    "subCategory": "Sub-Boards",
+    "partName": "Sub-Boards",
+    "compatibleDevices": [
+      "Moto G34",
+      "Moto G45"
+    ]
+  },
+  {
+    "brand": "Motorola",
+    "category": "cat_charging",
+    "subCategory": "Sub-Boards",
+    "partName": "Sub-Boards",
+    "compatibleDevices": [
+      "Moto G40 Fusion",
+      "Moto G60"
+    ]
+  },
+  {
+    "brand": "Motorola",
+    "category": "cat_charging",
+    "subCategory": "Sub-Boards",
+    "partName": "Sub-Boards",
+    "compatibleDevices": [
+      "Moto G54",
+      "Moto G54 Power"
+    ]
+  }
+]

@@ -657,6 +657,84 @@
   {
     "brand": "Multi",
     "category": "cat_ics",
+    "subCategory": "Power ic",
+    "partName": "HI6555",
+    "compatibleDevices": [
+      "( HI6555 )",
+      "Huawei P8 lite",
+      "Huawei GR5 2017"
+    ]
+  },
+  {
+    "brand": "Multi",
+    "category": "cat_ics",
+    "subCategory": "Power ic",
+    "partName": "PMI8952-000",
+    "compatibleDevices": [
+      "Qualcomm",
+      "( PMI8952-000 )",
+      "Redmi 3",
+      "Redmi 3S",
+      "Redmi Note 3",
+      "Redmi Note 3 Pro"
+    ]
+  },
+  {
+    "brand": "Multi",
+    "category": "cat_ics",
+    "subCategory": "Power ic",
+    "partName": "PM6150",
+    "compatibleDevices": [
+      "Qualcomm",
+      "( PM6150 )",
+      "Galaxy A70",
+      "Galaxy A70s",
+      "Xiaomi Mi 9T"
+    ]
+  },
+  {
+    "brand": "Multi",
+    "category": "cat_ics",
+    "subCategory": "Power ic",
+    "partName": "PM8953",
+    "compatibleDevices": [
+      "Qualcomm",
+      "( PM8953 )",
+      "Galaxy A20s",
+      "Galaxy A11",
+      "Redmi Note 4"
+    ]
+  },
+  {
+    "brand": "Multi",
+    "category": "cat_ics",
+    "subCategory": "Power ic",
+    "partName": "PM660",
+    "compatibleDevices": [
+      "Qualcomm",
+      "( PM660 )",
+      "Xiaomi Mi Max 3",
+      "OPPO R11"
+    ]
+  },
+  {
+    "brand": "Multi",
+    "category": "cat_ics",
+    "subCategory": "Power ic",
+    "partName": "PMI632",
+    "compatibleDevices": [
+      "Qualcomm",
+      "( PMI632 )",
+      "Redmi Note 8",
+      "Redmi 8A",
+      "Galaxy A20s",
+      "Galaxy A01",
+      "Galaxy A11"
+    ]
+  },
+  {
+    "brand": "Multi",
+    "category": "cat_ics",
     "subCategory": "Sound ic",
     "partName": "WCD9880",
     "compatibleDevices": [

@@ -170,7 +170,8 @@
     "partName": "Screen",
     "compatibleDevices": [
       "M10s 2019",
-      "A20 2019"
+      "A20 2019",
+      "Samsung Galaxy A20s"
     ]
   },
   {
@@ -191,7 +192,9 @@
     "compatibleDevices": [
       "A22 5G",
       "A22s 5G",
-      "F42 5G"
+      "F42 5G",
+      "Samsung Galaxy F22",
+      "Samsung Galaxy M22"
     ]
   },
   {
@@ -243,7 +246,8 @@
     "partName": "Screen",
     "compatibleDevices": [
       "SAMSUNG A35 5G",
-      "SAMSUNG A55 5G"
+      "SAMSUNG A55 5G",
+      "Samsung Galaxy M35 5G"
     ]
   },
   {
@@ -266,7 +270,8 @@
     "compatibleDevices": [
       "A14",
       "M14 5G",
-      "F14 5G"
+      "F14 5G",
+      "Samsung Galaxy A05s"
     ]
   },
   {
@@ -311,6 +316,69 @@
     "compatibleDevices": [
       "A60",
       "M40"
+    ]
+  },
+  {
+    "brand": "Samsung",
+    "category": "cat_screens",
+    "subCategory": "",
+    "partName": "Screen",
+    "compatibleDevices": [
+      "Samsung Galaxy A01",
+      "Samsung Galaxy M01"
+    ]
+  },
+  {
+    "brand": "Samsung",
+    "category": "cat_screens",
+    "subCategory": "",
+    "partName": "Screen",
+    "compatibleDevices": [
+      "Samsung Galaxy A01 Core",
+      "Samsung Galaxy M01 Core"
+    ]
+  },
+  {
+    "brand": "Samsung",
+    "category": "cat_screens",
+    "subCategory": "",
+    "partName": "Screen",
+    "compatibleDevices": [
+      "Samsung Galaxy A70",
+      "Samsung Galaxy A70s"
+    ]
+  },
+  {
+    "brand": "Samsung",
+    "category": "cat_screens",
+    "subCategory": "",
+    "partName": "Screen",
+    "compatibleDevices": [
+      "Samsung Galaxy C55",
+      "Samsung Galaxy F55",
+      "Samsung Galaxy M55",
+      "Samsung Galaxy M55s"
+    ]
+  },
+  {
+    "brand": "Samsung",
+    "category": "cat_screens",
+    "subCategory": "",
+    "partName": "Screen",
+    "compatibleDevices": [
+      "Samsung Galaxy J4+",
+      "Samsung Galaxy J6"
+    ]
+  },
+  {
+    "brand": "Samsung",
+    "category": "cat_screens",
+    "subCategory": "",
+    "partName": "Screen",
+    "compatibleDevices": [
+      "Samsung Galaxy Tab 3 Lite 7.0",
+      "Samsung Galaxy Tab 3 Lite 7.0 3G",
+      "Samsung Galaxy Tab 3 7.0"
     ]
   },
   {
@@ -448,7 +516,8 @@
       "NOTE 11 4G",
       "NOTE 11s 4G",
       "NOTE 12S",
-      "POCO M4 PRO 4G"
+      "POCO M4 PRO 4G",
+      "Redmi Note 11T Pro+"
     ]
   },
   {
@@ -506,7 +575,8 @@
       "11 PRIME",
       "NOTE 11R",
       "POCO M4 5G",
-      "POCO M5 4G"
+      "POCO M5 4G",
+      "Redmi Note 11E"
     ]
   },
   {
@@ -698,7 +768,8 @@
     "partName": "Screen",
     "compatibleDevices": [
       "Redmi K60",
-      "K60 PRO"
+      "K60 PRO",
+      "Xiaomi Poco F5 Pro"
     ]
   },
   {
@@ -1142,6 +1213,16 @@
     ]
   },
   {
+    "brand": "Xiaomi",
+    "category": "cat_screens",
+    "subCategory": "",
+    "partName": "Screen",
+    "compatibleDevices": [
+      "Mi Mix Evo",
+      "Xiaomi Mi Mix 2"
+    ]
+  },
+  {
     "brand": "Honor + Huawei",
     "category": "cat_screens",
     "subCategory": "",
@@ -1235,7 +1316,8 @@
     "compatibleDevices": [
       "P9 Lite SMART",
       "6C",
-      "6s"
+      "6s",
+      "Huawei P9 lite"
     ]
   },
   {
@@ -1281,7 +1363,9 @@
       "HUAWEI P SMART 2021",
       "Y7A",
       "X10 Lite",
-      "Enjoy 20se"
+      "Enjoy 20se",
+      "Huawei P Smart S",
+      "Huawei Enjoy 20 SE"
     ]
   },
   {
@@ -1506,7 +1590,8 @@
       "Y5 Prime 2018",
       "Y5 2018",
       "HONOR 7s",
-      "Play 7"
+      "Play 7",
+      "Huawei Y6 2017"
     ]
   },
   {
@@ -1563,7 +1648,8 @@
     "compatibleDevices": [
       "HONOR 8X",
       "View 10 Lite",
-      "9X Lite"
+      "9X Lite",
+      "Honor 9X"
     ]
   },
   {
@@ -1786,7 +1872,8 @@
     "partName": "Screen",
     "compatibleDevices": [
       "HONOR Y6-2 ( Y6 II )",
-      "5A"
+      "5A",
+      "Huawei Y6 II"
     ]
   },
   {
@@ -1986,7 +2073,8 @@
       "HONOR X9C",
       "HONOR X60 PRO",
       "HONOR Magic 70 Lite",
-      "HONOR 300 GT"
+      "HONOR 300 GT",
+      "Honor 60 Pro"
     ]
   },
   {
@@ -2029,7 +2117,8 @@
     "compatibleDevices": [
       "HONOR Nova 12s",
       "HONOR Nova 12 Vitality",
-      "HONOR Nova 11"
+      "HONOR Nova 11",
+      "Huawei Nova 10"
     ]
   },
   {
@@ -2154,7 +2243,8 @@
       "oppo A94 5G",
       "oppo A95 4G",
       "oppo A95 5G",
-      "oppo A74 4G"
+      "oppo A74 4G",
+      "Oppo Find X2 Neo"
     ]
   },
   {
@@ -2168,7 +2258,8 @@
       "A53 5G",
       "Realme 7 5G",
       "Realme 7",
-      "Narzo 30 PRO 5G"
+      "Narzo 30 PRO 5G",
+      "Oppo F5"
     ]
   },
   {
@@ -2529,7 +2620,8 @@
       "Realme C11 2021",
       "C20",
       "C21",
-      "Narzo 50i"
+      "Narzo 50i",
+      "Realme C25Y"
     ]
   },
   {
@@ -2672,7 +2764,11 @@
       "OPPO A3 Pro",
       "OPPO A5 Vitality 5G",
       "OPPO A5 Pro 4G",
-      "OPPO A5 Pro 5G"
+      "OPPO A5 Pro 5G",
+      "Realme Narzo 80 Lite 5G",
+      "Realme Note 70",
+      "Realme Note 70T",
+      "Realme Note 80"
     ]
   },
   {
@@ -2923,7 +3019,10 @@
       "Reno 8T",
       "Reno8 5G",
       "A78 4G",
-      "Realme11"
+      "Realme11",
+      "Oppo Reno7",
+      "Oppo Reno7 SE",
+      "Oppo Reno8 T"
     ]
   },
   {
@@ -2982,7 +3081,8 @@
     "compatibleDevices": [
       "OnePlus Nord 5G",
       "OnePlus Z 5G",
-      "OnePlus 8 Nord 5G"
+      "OnePlus 8 Nord 5G",
+      "Realme X50 Pro"
     ]
   },
   {
@@ -3132,6 +3232,120 @@
     ]
   },
   {
+    "brand": "oppo + realme",
+    "category": "cat_screens",
+    "subCategory": "",
+    "partName": "Screen",
+    "compatibleDevices": [
+      "OnePlus 10 Pro",
+      "Oppo Find X5 Pro"
+    ]
+  },
+  {
+    "brand": "oppo + realme",
+    "category": "cat_screens",
+    "subCategory": "",
+    "partName": "Screen",
+    "compatibleDevices": [
+      "OnePlus 11R",
+      "OnePlus Ace 2",
+      "Oppo Find X6"
+    ]
+  },
+  {
+    "brand": "oppo + realme",
+    "category": "cat_screens",
+    "subCategory": "",
+    "partName": "Screen",
+    "compatibleDevices": [
+      "Oppo F5 Youth",
+      "Realme 1"
+    ]
+  },
+  {
+    "brand": "oppo + realme",
+    "category": "cat_screens",
+    "subCategory": "",
+    "partName": "Screen",
+    "compatibleDevices": [
+      "Oppo K3",
+      "Realme X"
+    ]
+  },
+  {
+    "brand": "oppo + realme",
+    "category": "cat_screens",
+    "subCategory": "",
+    "partName": "Screen",
+    "compatibleDevices": [
+      "Realme X3",
+      "Realme X50"
+    ]
+  },
+  {
+    "brand": "OnePlus",
+    "category": "cat_screens",
+    "subCategory": "",
+    "partName": "Screen",
+    "compatibleDevices": [
+      "OnePlus 12R",
+      "OnePlus Ace 3",
+      "OnePlus Ace 3 Pro"
+    ]
+  },
+  {
+    "brand": "OnePlus",
+    "category": "cat_screens",
+    "subCategory": "",
+    "partName": "Screen",
+    "compatibleDevices": [
+      "OnePlus 13R",
+      "OnePlus Ace 5",
+      "OnePlus Ace 5 Pro"
+    ]
+  },
+  {
+    "brand": "OnePlus",
+    "category": "cat_screens",
+    "subCategory": "",
+    "partName": "Screen",
+    "compatibleDevices": [
+      "OnePlus 7 Pro",
+      "OnePlus 7T Pro",
+      "OnePlus 7 Pro 5G"
+    ]
+  },
+  {
+    "brand": "OnePlus",
+    "category": "cat_screens",
+    "subCategory": "",
+    "partName": "Screen",
+    "compatibleDevices": [
+      "OnePlus 8T",
+      "OnePlus 9R"
+    ]
+  },
+  {
+    "brand": "OnePlus",
+    "category": "cat_screens",
+    "subCategory": "",
+    "partName": "Screen",
+    "compatibleDevices": [
+      "OnePlus Ace 3V",
+      "OnePlus Nord 4"
+    ]
+  },
+  {
+    "brand": "OnePlus",
+    "category": "cat_screens",
+    "subCategory": "",
+    "partName": "Screen",
+    "compatibleDevices": [
+      "OnePlus Nord CE3",
+      "OnePlus Nord CE4"
+    ]
+  },
+  {
     "brand": "infinix + Tecno + itel",
     "category": "cat_screens",
     "subCategory": "",
@@ -3253,7 +3467,8 @@
       "SPARK 5 PRO",
       "Note 7 Lite",
       "S5",
-      "S5 Lite"
+      "S5 Lite",
+      "Infinix S5 Pro"
     ]
   },
   {
@@ -3298,7 +3513,8 @@
     "partName": "Screen",
     "compatibleDevices": [
       "SPARK 4 Air",
-      "SPARK GO 2019"
+      "SPARK GO 2019",
+      "Tecno Spark Go 1"
     ]
   },
   {
@@ -3580,7 +3796,8 @@
       "SPARK GO 2022",
       "POP 5 PRO",
       "POP 5 Lite",
-      "SMART 6"
+      "SMART 6",
+      "Tecno Pop 5 LTE"
     ]
   },
   {
@@ -3689,7 +3906,8 @@
       "SPARK 20 PRO",
       "POVA 6 Neo 4G",
       "Note 40X 5G",
-      "Benco S1 PRO"
+      "Benco S1 PRO",
+      "Infinix Note 40 Pro+"
     ]
   },
   {
@@ -4029,6 +4247,36 @@
     ]
   },
   {
+    "brand": "infinix + Tecno + itel",
+    "category": "cat_screens",
+    "subCategory": "",
+    "partName": "Screen",
+    "compatibleDevices": [
+      "Infinix Hot 7",
+      "Tecno Spark 3"
+    ]
+  },
+  {
+    "brand": "infinix + Tecno + itel",
+    "category": "cat_screens",
+    "subCategory": "",
+    "partName": "Screen",
+    "compatibleDevices": [
+      "Infinix Hot 7",
+      "Infinix Hot 7 Pro"
+    ]
+  },
+  {
+    "brand": "infinix + Tecno + itel",
+    "category": "cat_screens",
+    "subCategory": "",
+    "partName": "Screen",
+    "compatibleDevices": [
+      "Infinix Smart 2",
+      "Infinix Smart 2 Pro"
+    ]
+  },
+  {
     "brand": "vivo",
     "category": "cat_screens",
     "subCategory": "",
@@ -4046,7 +4294,9 @@
     "partName": "Screen",
     "compatibleDevices": [
       "Y100",
-      "T2 5G"
+      "T2 5G",
+      "Vivo iQOO Z7",
+      "Vivo Y100A"
     ]
   },
   {
@@ -4190,7 +4440,8 @@
       "Z5x",
       "U3",
       "U3x",
-      "T2x 5G"
+      "T2x 5G",
+      "Vivo Z1 Pro"
     ]
   },
   {
@@ -4202,7 +4453,17 @@
       "Y27 5G",
       "Y27s",
       "Y36 4G",
-      "Y36 5G"
+      "Y36 5G",
+      "Vivo T3 Lite",
+      "Vivo Y03",
+      "Vivo Y03t",
+      "vivo Y18 (India)",
+      "Vivo Y28s",
+      "vivo Y37 (2015)",
+      "vivo Y100i",
+      "Vivo Y78+",
+      "vivo Y78t",
+      "Vivo Z8"
     ]
   },
   {
@@ -4264,7 +4525,10 @@
       "Y12",
       "Y15",
       "Y17",
-      "( 2019 )"
+      "( 2019 )",
+      "vivo Y05",
+      "vivo Y11d",
+      "Vivo Y21"
     ]
   },
   {
@@ -4323,7 +4587,8 @@
     "partName": "Screen",
     "compatibleDevices": [
       "Y30",
-      "Y30i"
+      "Y30i",
+      "vivo Y50 (China)"
     ]
   },
   {
@@ -4376,7 +4641,9 @@
       "vivo V23E 4G",
       "vivo V23E 5G",
       "vivo Y73 4G 2021",
-      "vivo S7T 5G"
+      "vivo S7T 5G",
+      "Vivo S7",
+      "Vivo V20 Pro"
     ]
   },
   {
@@ -4462,6 +4729,191 @@
       "vivo Y300t",
       "iQOO Z9x",
       "iQOO Z10x"
+    ]
+  },
+  {
+    "brand": "vivo",
+    "category": "cat_screens",
+    "subCategory": "",
+    "partName": "Screen",
+    "compatibleDevices": [
+      "Vivo iQOO 5",
+      "Vivo iQOO Z5"
+    ]
+  },
+  {
+    "brand": "vivo",
+    "category": "cat_screens",
+    "subCategory": "",
+    "partName": "Screen",
+    "compatibleDevices": [
+      "Vivo iQOO Neo 5",
+      "Vivo S15"
+    ]
+  },
+  {
+    "brand": "vivo",
+    "category": "cat_screens",
+    "subCategory": "",
+    "partName": "Screen",
+    "compatibleDevices": [
+      "Vivo iQOO Z10",
+      "vivo iQOO Z10R (India)",
+      "Vivo T4",
+      "vivo T4R",
+      "Vivo V50",
+      "Vivo V50e"
+    ]
+  },
+  {
+    "brand": "vivo",
+    "category": "cat_screens",
+    "subCategory": "",
+    "partName": "Screen",
+    "compatibleDevices": [
+      "Vivo iQOO Z9s",
+      "Vivo T3 Pro",
+      "vivo V40e",
+      "Vivo Y400 Pro"
+    ]
+  },
+  {
+    "brand": "vivo",
+    "category": "cat_screens",
+    "subCategory": "",
+    "partName": "Screen",
+    "compatibleDevices": [
+      "Vivo S12 Pro",
+      "Vivo S9",
+      "Vivo V23"
+    ]
+  },
+  {
+    "brand": "vivo",
+    "category": "cat_screens",
+    "subCategory": "",
+    "partName": "Screen",
+    "compatibleDevices": [
+      "Vivo S15e",
+      "Vivo S9e",
+      "Vivo T1 Pro",
+      "Vivo V21 5G",
+      "Vivo V25",
+      "Vivo V25e"
+    ]
+  },
+  {
+    "brand": "vivo",
+    "category": "cat_screens",
+    "subCategory": "",
+    "partName": "Screen",
+    "compatibleDevices": [
+      "Vivo V15 Pro",
+      "Vivo X27"
+    ]
+  },
+  {
+    "brand": "vivo",
+    "category": "cat_screens",
+    "subCategory": "",
+    "partName": "Screen",
+    "compatibleDevices": [
+      "Vivo X30",
+      "Vivo X30 Pro"
+    ]
+  },
+  {
+    "brand": "vivo",
+    "category": "cat_screens",
+    "subCategory": "",
+    "partName": "Screen",
+    "compatibleDevices": [
+      "vivo Y31d",
+      "vivo Y500i",
+      "vivo Y51 Pro"
+    ]
+  },
+  {
+    "brand": "ZTE",
+    "category": "cat_screens",
+    "subCategory": "",
+    "partName": "Screen",
+    "compatibleDevices": [
+      "Blade V30 Vita",
+      "ZTE Blade V2020 Smart"
+    ]
+  },
+  {
+    "brand": "ZTE",
+    "category": "cat_screens",
+    "subCategory": "",
+    "partName": "Screen",
+    "compatibleDevices": [
+      "Nubia Neo 2 5G",
+      "ZTE Nubia Focus Pro"
+    ]
+  },
+  {
+    "brand": "ZTE",
+    "category": "cat_screens",
+    "subCategory": "",
+    "partName": "Screen",
+    "compatibleDevices": [
+      "ZTE Blade A3 2019",
+      "ZTE Blade L8",
+      "ZTE Blade L9"
+    ]
+  },
+  {
+    "brand": "ZTE",
+    "category": "cat_screens",
+    "subCategory": "",
+    "partName": "Screen",
+    "compatibleDevices": [
+      "ZTE Blade A51",
+      "ZTE Blade A71"
+    ]
+  },
+  {
+    "brand": "ZTE",
+    "category": "cat_screens",
+    "subCategory": "",
+    "partName": "Screen",
+    "compatibleDevices": [
+      "ZTE Blade A53",
+      "ZTE Blade A53 Plus"
+    ]
+  },
+  {
+    "brand": "ZTE",
+    "category": "cat_screens",
+    "subCategory": "",
+    "partName": "Screen",
+    "compatibleDevices": [
+      "ZTE Blade A72",
+      "ZTE Blade A72S",
+      "ZTE Blade V40 Smart",
+      "ZTE Blade V40 Vita"
+    ]
+  },
+  {
+    "brand": "ZTE",
+    "category": "cat_screens",
+    "subCategory": "",
+    "partName": "Screen",
+    "compatibleDevices": [
+      "ZTE Blade A75 5G",
+      "Nubia Focus"
+    ]
+  },
+  {
+    "brand": "ZTE",
+    "category": "cat_screens",
+    "subCategory": "",
+    "partName": "Screen",
+    "compatibleDevices": [
+      "ZTE Blade V60 Design",
+      "Nubia V60 Design"
     ]
   },
   {
@@ -4637,6 +5089,222 @@
       "MOTRELA G54 POWER",
       "MOTRELA G55",
       "MOTRELA G64"
+    ]
+  },
+  {
+    "brand": "Motorola",
+    "category": "cat_screens",
+    "subCategory": "",
+    "partName": "Screen",
+    "compatibleDevices": [
+      "Moto E14",
+      "Moto G04",
+      "Moto G04s"
+    ]
+  },
+  {
+    "brand": "Motorola",
+    "category": "cat_screens",
+    "subCategory": "",
+    "partName": "Screen",
+    "compatibleDevices": [
+      "Moto E14",
+      "Moto G04",
+      "Moto G24",
+      "Moto G24 Power"
+    ]
+  },
+  {
+    "brand": "Motorola",
+    "category": "cat_screens",
+    "subCategory": "",
+    "partName": "Screen",
+    "compatibleDevices": [
+      "Moto E15",
+      "Moto G05",
+      "Moto G15"
+    ]
+  },
+  {
+    "brand": "Motorola",
+    "category": "cat_screens",
+    "subCategory": "",
+    "partName": "Screen",
+    "compatibleDevices": [
+      "Moto E22i",
+      "Moto E22"
+    ]
+  },
+  {
+    "brand": "Motorola",
+    "category": "cat_screens",
+    "subCategory": "",
+    "partName": "Screen",
+    "compatibleDevices": [
+      "Moto E30",
+      "Moto E40"
+    ]
+  },
+  {
+    "brand": "Motorola",
+    "category": "cat_screens",
+    "subCategory": "",
+    "partName": "Screen",
+    "compatibleDevices": [
+      "Moto E6s",
+      "Moto E6i"
+    ]
+  },
+  {
+    "brand": "Motorola",
+    "category": "cat_screens",
+    "subCategory": "",
+    "partName": "Screen",
+    "compatibleDevices": [
+      "Moto E7 Power",
+      "Moto E7",
+      "Moto E7i Power"
+    ]
+  },
+  {
+    "brand": "Motorola",
+    "category": "cat_screens",
+    "subCategory": "",
+    "partName": "Screen",
+    "compatibleDevices": [
+      "Moto G10",
+      "Moto G20",
+      "Moto G30"
+    ]
+  },
+  {
+    "brand": "Motorola",
+    "category": "cat_screens",
+    "subCategory": "",
+    "partName": "Screen",
+    "compatibleDevices": [
+      "Moto G13",
+      "Moto G23",
+      "Moto G34",
+      "Moto G45"
+    ]
+  },
+  {
+    "brand": "Motorola",
+    "category": "cat_screens",
+    "subCategory": "",
+    "partName": "Screen",
+    "compatibleDevices": [
+      "Moto G14",
+      "Moto G32",
+      "Moto G54",
+      "Moto G54 Power",
+      "Moto G73",
+      "Motorola Moto G55",
+      "Motorola Moto G64"
+    ]
+  },
+  {
+    "brand": "Motorola",
+    "category": "cat_screens",
+    "subCategory": "",
+    "partName": "Screen",
+    "compatibleDevices": [
+      "Moto G32",
+      "Moto G62 5G",
+      "Moto G73"
+    ]
+  },
+  {
+    "brand": "Motorola",
+    "category": "cat_screens",
+    "subCategory": "",
+    "partName": "Screen",
+    "compatibleDevices": [
+      "Moto G45",
+      "Moto G34"
+    ]
+  },
+  {
+    "brand": "Motorola",
+    "category": "cat_screens",
+    "subCategory": "",
+    "partName": "Screen",
+    "compatibleDevices": [
+      "Moto G60s",
+      "Moto G40 Fusion",
+      "Moto G60"
+    ]
+  },
+  {
+    "brand": "Motorola",
+    "category": "cat_screens",
+    "subCategory": "",
+    "partName": "Screen",
+    "compatibleDevices": [
+      "Motorola Edge 40",
+      "Motorola Edge 40 Neo"
+    ]
+  },
+  {
+    "brand": "Nokia",
+    "category": "cat_screens",
+    "subCategory": "",
+    "partName": "Screen",
+    "compatibleDevices": [
+      "Nokia 7.2",
+      "Nokia 6.2"
+    ]
+  },
+  {
+    "brand": "Nokia",
+    "category": "cat_screens",
+    "subCategory": "",
+    "partName": "Screen",
+    "compatibleDevices": [
+      "Nokia C10",
+      "Nokia C20",
+      "Nokia C21"
+    ]
+  },
+  {
+    "brand": "Nokia",
+    "category": "cat_screens",
+    "subCategory": "",
+    "partName": "Screen",
+    "compatibleDevices": [
+      "Nokia C22",
+      "Nokia C32"
+    ]
+  },
+  {
+    "brand": "Nokia",
+    "category": "cat_screens",
+    "subCategory": "",
+    "partName": "Screen",
+    "compatibleDevices": [
+      "Nokia G10",
+      "Nokia G20"
+    ]
+  },
+  {
+    "brand": "Nokia",
+    "category": "cat_screens",
+    "subCategory": "",
+    "partName": "Screen",
+    "compatibleDevices": [
+      "Nokia G11",
+      "Nokia G21"
+    ]
+  },
+  {
+    "brand": "Nokia",
+    "category": "cat_screens",
+    "subCategory": "",
+    "partName": "Screen",
+    "compatibleDevices": [
+      "Nokia X10",
+      "Nokia X20"
     ]
   }
 ]
