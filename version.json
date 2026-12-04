@@ -1,12 +1,12 @@
 {
-  "app_version": "1.0.1",
-  "build_number": 2,
+  "app_version": "1.0.0",
+  "build_number": 1,
   "data_version": 1,
   "force_update": false,
   "release_date": "2026-12-4",
   "release_notes": "• الإطلاق الرسمي لتطبيق MADAR Compatibility\n• تحديث شامل لقاعدة بيانات التوافقات (الشاشات، البطاريات، الكونكترات، الآيسيهات، وبوردات وفلاتات الشحن)\n• فحص التحديثات الفورية والتحميل التلقائي",
-  "download_url_android": "https://github.com/fadixido/core_parts_data_system/releases/download/v1.0.1/MADAR_Comapatibility_v1.0.1.apk",
-  "download_url_windows": "https://github.com/fadixido/core_parts_data_system/releases/download/v1.0.1/MADAR_Comapatibility_v1.0.1_Setup.exe",
+  "download_url_android": "https://github.com/fadixido/core_parts_data_system/releases/download/v1.0.0/MADAR_Comapatibility_v1.0.0.apk",
+  "download_url_windows": "https://github.com/fadixido/core_parts_data_system/releases/download/v1.0.0/MADAR_Comapatibility_v1.0.0_Setup.exe",
   "data_files": [
     "screens.json",
     "batteries.json",
