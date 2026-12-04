@@ -1,7 +1,7 @@
 {
   "app_version": "1.0.0",
   "build_number": 1,
-  "data_version": 1,
+  "data_version": 2,
   "force_update": false,
   "release_date": "2026-12-4",
   "release_notes": "• الإطلاق الرسمي لتطبيق MADAR Compatibility\n• تحديث شامل لقاعدة بيانات التوافقات (الشاشات، البطاريات، الكونكترات، الآيسيهات، وبوردات وفلاتات الشحن)\n• فحص التحديثات الفورية والتحميل التلقائي",
