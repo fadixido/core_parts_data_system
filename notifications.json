@@ -6,4 +6,12 @@
     "date": "2026-12-4",
     "type": "announcement"
   }
+      "notif_4": {
+        "id": "notif_alert_example",
+        "title": "تنبيه صيانة مهم",
+        "message": "ننصح بالتحقق من الموديل الفرعي قبل تركيب القطعة لتفادي أي اختلاف.",
+        "date": "2026-12-04",
+        "type": "alert",
+        "action_url": "https://t.me/MADAR_Offical"
+    }
 }
